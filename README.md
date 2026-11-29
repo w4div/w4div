@@ -28,8 +28,8 @@
 ##
 <div align="center">
 <summary>Ewewew I’m France’s haters number 1😡😡👎👎 ok js kidding, I just rlly dislike him.</summary>
-<summary>England Fictkin, Canada and Italy Kins !</summary>
-<summary>Roleplay Are okay, but I don’t think I can do it.</summary>
+<summary>England Fictkin, Canada and Italy Kins ! Doubles iwec</summary>
+<summary>Roleplay Are okay!</summary>
 </div>
 
 ##
