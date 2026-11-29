@@ -28,13 +28,14 @@
 ##
 <div align="center">
 Ewewew I’m France’s haters number 1😡😡👎👎 ok js kidding, I just rlly dislike him.
+  
 England Fictkin, Canada and Italy Kins !
 </div>
 
 ##
 <div align="center">
   <details>
-    <summary>$\color{purple}{\text{🐾🍵}}$</summary>
+    <summary>🐾🍵</summary>
     <br>
     <a href="https://github.com/pt-fashion">
      pt-fashion
