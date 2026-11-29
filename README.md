@@ -21,9 +21,8 @@
 
 ##
 <div align="center">
-<summary>Ewewew I’m France’s/Francis Bonnefoy’s haters number 1😡😡 just kidding, but I really dislike him👎👎</summary>
-<summary>I love England/Arthur Kirkland❤️❤️ reason: Tsundere because I love all Tsundere characters👍👍</summary>
-<summary>Also Caname, Engcan, Fracan, USUK and FrUS DNI.</summary>
+<summary>Ewewew I’m France’s haters number 1😡😡👎👎 ok js kidding, I just rlly dislike him.</summary>
+<summary>England Fictkin❤️❤️</summary> 
 </div>
 
 ##
