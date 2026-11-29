@@ -27,8 +27,8 @@
 
 ##
 <div align="center">
-<summary>Ewewew I’m France’s haters number 1😡😡👎👎 ok js kidding, I just rlly dislike him.</summary>
-<summary>England Fictkin❤️❤️</summary> 
+Ewewew I’m France’s haters number 1😡😡👎👎 ok js kidding, I just rlly dislike him.
+England Fictkin, Canada and Italy Kins !
 </div>
 
 ##
