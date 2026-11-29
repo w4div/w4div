@@ -28,7 +28,7 @@
 ##
 <div align="center">
 Ewewew I’m France’s haters number 1😡😡👎👎 ok js kidding, I just rlly dislike him.
-  
+
 England Fictkin, Canada and Italy Kins !
 </div>
 
