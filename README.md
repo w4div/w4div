@@ -30,7 +30,7 @@
 <summary>Ewewew I’m France’s haters number 1😡😡👎👎 ok js kidding, I just rlly dislike him.</summary>
 <summary>England Fictkin, Canada and Italy Kins ! Doubles iwec</summary>
 <summary>Shelly, Dessa Fictkins, Waxwell and Soulvester Kins ! Doubles iwec</summary>
-<summary>c+h freely, w2i, w2ship/w2shipwithmyoc, problematic, dark/pro/kidshippers or pedos/zoophiles dni, s*ulb*sket and fl*meknight dni, FrUS, Engcan, Fracan, Caname, Cucan dni.</summary>
+<summary>c+h freely, w2i, w2ship/w2shipwithmyoc, problematic, dark/pro/kidshippers or pedos/zoophiles dni, s*ulb*sket and fl*meknight dniuf, FrUS, Engcan, Fracan, Caname, Cucan dni.</summary>
 </div>
 
 ##
