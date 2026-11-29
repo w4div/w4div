@@ -8,7 +8,13 @@
 <br>
 
 <a href="https://pronouns.cc/@Wadivuiikkkhvoid">
-  prns.cc
+  my prns.cc
+</a>
+
+<br>
+
+<a href="https://pronouns.cc/@Wadivuiikkkhvoid/Morocco">
+  APH oc prns.cc
 </a>
 
 <br>
