@@ -28,7 +28,7 @@
 ##
 <div align="center">
   <details>
-    <summary>$\color{purple}{\text{💉}}$</summary>
+    <summary>$\color{purple}{\text{🐾🍵}}$</summary>
     <br>
     <a href="https://github.com/pt-fashion">
      pt-fashion
