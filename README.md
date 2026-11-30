@@ -63,3 +63,4 @@
 ##
 <summary>c+h freely, w2i, w2ship/w2shipwithmyoc, problematic/dark/pro/kidshippers or pedos/zoophiles dni, racisms/racists dni.</summary>
 <summary>I love shipping rarepairs, ok.</summary>
+<summary>This might sound strange, but I’m afraid of balloons. ok. a little balloonphobia i guess.</summary>
