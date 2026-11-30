@@ -12,7 +12,7 @@
 <a href="https://pronouns.cc/@w4divcapsulon">
   my prns.cc
 </a>
-or
+and
 <a href="https://pronouns.cc/@w4divcapsulon/Morocco">
   APH oc prns.cc
 </a>
@@ -28,7 +28,7 @@ or
 <a href="https://github.com/w4div/w4divOCS.git">
    OC(s)
 </a>
-or
+and
 <a href="https://github.com/PHILLIPACAPSULON">
    Phil’s GitHub/Oc’s GitHub
 </a>
