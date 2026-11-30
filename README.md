@@ -42,9 +42,10 @@
 ## DW
 <div align="center">
 <summary>Shelly, Dessa Fictkins, Waxwell and Soulvester Kins ! Doubles iwec</summary>
-<summary>s*ulb*sket and fl*meknight dniuf</summary>
+<summary>s*ulb*sket, fl*meknight and B*rryFunny dniuf</summary>
+<summary>My ship : All Sprout ships and All Waxwell ships</summary>
 <summary>Fav ship : BasketCookie</summary>
-<summary>FAV RAREPAIR SHIPS : FlowerTissue, BalloonOrnament, CandyKnight</summary>
+<summary>FAV RAREPAIR SHIPS : FlowerTissue, BalloonOrnament, CandyKnight, CandleSyringe and BerryCandle</summary>
 <summary>RP is allowed, but not when I’m mad/upset or sad</summary>
 </div>
 
