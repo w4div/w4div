@@ -31,7 +31,10 @@
 <div align="center">
 <summary>Ewewew I’m France’s haters number 1😡😡👎👎 ok js kidding, I just rlly dislike him.</summary>
 <summary>England Fictkin, Canada and Italy Kins ! Doubles iwec</summary>
-<summary>USUK, FrUS, Engcan, Fracan, Caname dni and Cucan dniuf</summary>
+<summary>USUK, FrUS, Engcan, Fracan, Caname dni, All America ships and Cucan dniuf</summary>
+<summary>**My ships** : All England ships, Gerita, Itapan, Thaipan, Sufin, HunUkr and AusSwiss</summary>
+<summary>**Fav ships** : FrUK and Ruscan</summary>
+<summary>**MY RAREPAIR SHIP** : Estotenstein</summary>
 <summary>My APH main oc is Morocco !🍵 Main Yumeship is SpaMor !!🇪🇸🇲🇦</summary>
 <summary>RP is allowed, but not when I’m mad/upset or sad</summary>
 </div>
