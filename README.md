@@ -9,13 +9,13 @@
 
 <br>
 
-<a href="https://pronouns.cc/@Wadivuiikkkhvoid">
+<a href="https://pronouns.cc/@w4divcapsulon">
   my prns.cc
 </a>
 
 <br>
 
-<a href="https://pronouns.cc/@Wadivuiikkkhvoid/Morocco">
+<a href="https://pronouns.cc/@w4divcapsulon/Morocco">
   APH oc prns.cc
 </a>
 
