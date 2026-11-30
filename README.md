@@ -1,4 +1,4 @@
-# IM ENGLAND FICTKIN/YUME AND CANADA KIN/YUME! DOUBLES IWEC
+# IM ENGLAND FICTKIN/YUME AND CANADA YUME! DOUBLES IWEC
 *IM NOT SPAIN YUME ! I JUST SHIP HIM WITH MY OC !*
 ![england](https://cdn.phototourl.com/anon/2026-11-29-aec0d3f0-9e35-4aa4-ad82-81ad49dddf2d.jpg)
 <div align="center">
@@ -27,13 +27,19 @@
 
 <br>
 
-##
+## APH
 <div align="center">
 <summary>Ewewew I’m France’s haters number 1😡😡👎👎 ok js kidding, I just rlly dislike him.</summary>
 <summary>England Fictkin, Canada and Italy Kins ! Doubles iwec</summary>
-<summary>Shelly, Dessa Fictkins, Waxwell and Soulvester Kins ! Doubles iwec</summary>
-<summary>c+h freely, w2i, w2ship/w2shipwithmyoc, problematic/dark/pro/kidshippers or pedos/zoophiles dni, racisms/racists dni, s*ulb*sket and fl*meknight dniuf, USUK, FrUS, Engcan, Fracan, Caname dni and Cucan dniuf </summary>
+<summary>USUK, FrUS, Engcan, Fracan, Caname dni and Cucan dniuf</summary>
 <summary>My APH main oc is Morocco !🍵 Main Yumeship is SpaMor !!🇪🇸🇲🇦</summary>
+<summary>RP is allowed, but not when I’m mad/upset or sad</summary>
+</div>
+
+## DW
+<div align="center">
+<summary>Shelly, Dessa Fictkins, Waxwell and Soulvester Kins ! Doubles iwec</summary>
+<summary>s*ulb*sket and fl*meknight dniuf</summary>
 <summary>RP is allowed, but not when I’m mad/upset or sad</summary>
 </div>
 
@@ -48,3 +54,6 @@
     <br>
   </details>
 </div>
+
+##
+c+h freely, w2i, w2ship/w2shipwithmyoc, problematic/dark/pro/kidshippers or pedos/zoophiles dni, racisms/racists dni
