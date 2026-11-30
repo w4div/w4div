@@ -12,9 +12,7 @@
 <a href="https://pronouns.cc/@w4divcapsulon">
   my prns.cc
 </a>
-
-<br>
-
+or
 <a href="https://pronouns.cc/@w4divcapsulon/Morocco">
   APH oc prns.cc
 </a>
