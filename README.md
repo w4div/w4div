@@ -35,7 +35,9 @@ and
 
 <br>
 
-## APH
+#
+
+# APH
 <div align="center">
 <summary>Ewewew I’m France’s haters number 1😡😡👎👎 ok js kidding, I just rlly dislike him.</summary>
 <summary>England Fictkin, Canada and Italy Kins ! Doubles iwec</summary>
@@ -47,7 +49,7 @@ and
 <summary>RP is allowed, but not when I’m mad/upset or sad</summary>
 </div>
 
-## DW
+# DW
 <div align="center">
 <summary>Shelly, Dessa Fictkins, Waxwell and Soulvester Kins ! Doubles iwec</summary>
 <summary>s*ulb*sket, fl*meknight and B*rryFunny dniuf</summary>
@@ -57,7 +59,7 @@ and
 <summary>RP is allowed, but not when I’m mad/upset or sad</summary>
 </div>
 
-##
+#
 <div align="center">
   <details>
     <summary>🐾🍵</summary>
@@ -66,12 +68,12 @@ and
      pt-fashion
     </a>
     <br>
-
+    
 ![coolestpony](https://cdn.phototourl.com/anon/2026-11-30-4e99939f-1cea-4a41-b3a3-93688b7ca4dc.jpg) Voidirusbli is my old user !
   </details>
 </div>
 
-##
+#
 <summary>c+h freely, w2i, w2ship/w2shipwithmyoc, Do not copy/inspo/cover, problematic/dark/pro/kidshippers or pedos/zoophiles dni, racisms/racists dni.</summary>
 <summary>I love shipping rarepairs, ok.</summary>
 <summary>This might sound strange, but I’m afraid of balloons. ok. a little balloonphobia i guess.</summary>
