@@ -37,6 +37,8 @@ and
 
 #
 - **“Are you lesbian?”** - “Not sure, but I have had a girlfriend before, now she’s my ex maybe??”
+- **”Are you still thinking about her?”** - “Yes, for the entire month of September and I miss her😢😢”
+- At first, she was both pansexual and a lesbian, while I was both aroace and bisexual. After we broke up, she identified as aromantic, while I am an aroace, transgender man and bisexual.
 
 # APH
 <div align="center">
