@@ -80,3 +80,4 @@ and
 <summary>c+h freely, w2i, w2ship/w2shipwithmyoc, Do not copy/inspo/cover, problematic/dark/pro/kidshippers or pedos/zoophiles dni, racisms/racists dni, homophobias/Transphobias dni.</summary>
 <summary>I love shipping rarepairs, ok.</summary>
 <summary>This might sound strange, but I’m afraid of balloons. ok. a little balloonphobia i guess.</summary>
+<summary>I ABSOLUTELY HATE PINEAPPLE. IF SOMEONE OFFERS ME PINEAPPLE, I MIGHT TELL THEM TO TAKE IT AWAY OR I MIGHT JUST LEAVE THE GAME AND DISAPPEARS FOR A WHILE. OK SOUND STRANGE. . .</summary>
