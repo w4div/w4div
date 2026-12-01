@@ -36,6 +36,8 @@ and
 <br>
 
 #
+**“Are you lesbian?”**
+“Not sure, but I have had a girlfriend before, now she’s my ex maybe??”
 
 # APH
 <div align="center">
