@@ -43,10 +43,7 @@ and
 <div align="center">
 <summary>Ewewew I’m France’s haters number 1😡😡👎👎 ok js kidding, I just rlly dislike him.</summary>
 <summary>England Fictkin, Canada and Italy Kins ! Doubles iwec</summary>
-<summary>USUK, FrUS, Engcan, Fracan, Caname dni, All America ships and Cucan dniuf</summary>
-<summary>My ships : All England ships (except minors), Gerita, Itapan, Thaipan, Sufin, HunUkr and AusSwiss</summary>
-<summary>Fav ships : FrUK and Ruscan</summary>
-<summary>MY RAREPAIR SHIP : Estotenstein</summary>
+<summary>USUK, FrUS, Engcan, Fracan, Caname dni.</summary>
 <summary>My APH main oc is Morocco !🍵 Main Yumeship is SpaMor !!🇪🇸🇲🇦</summary>
 <summary>RP is allowed, but not when I’m mad/upset or sad</summary>
 </div>
@@ -54,11 +51,6 @@ and
 # DW
 <div align="center">
 <summary>Shelly, Dessa Fictkins, Waxwell and Soulvester Kins ! Doubles iwec</summary>
-<summary>s*ulb*sket, fl*meknight, B*rryFunny, Fl*meangry and Fl*meink dniuf</summary>
-<summary>My ship : All Sprout ships and All Waxwell ships (except minors)</summary>
-<summary>Fav ship : BasketCookie</summary>
-<summary>FAV RAREPAIR SHIPS : FlowerTissue, BalloonOrnament, CandyKnight, CandleSyringe and BerryCandle</summary>
-<summary>if my ships on your DNI, ok I won't int w u.</summary>
 <summary>RP is allowed, but not when I’m mad/upset or sad</summary>
 </div>
 
@@ -78,6 +70,7 @@ and
 
 #
 <summary>c+h freely, w2i, w2ship/w2shipwithmyoc, Do not copy/inspo/cover, problematic/dark/pro/kidshippers or pedos/zoophiles dni, racisms/racists dni, homophobias/Transphobias dni.</summary>
+<summary>Do not block me without a reason.</summary>
 <summary>I love shipping rarepairs, ok.</summary>
 <summary>This might sound strange, but I’m afraid of balloons. ok. a little balloonphobia i guess.</summary>
 <summary>I ABSOLUTELY HATE PINEAPPLE. IF SOMEONE OFFERS ME PINEAPPLE, I MIGHT TELL THEM TO TAKE IT AWAY OR I MIGHT JUST LEAVE THE GAME AND DISAPPEARS FOR A WHILE. OK SOUND STRANGE. . .</summary>
