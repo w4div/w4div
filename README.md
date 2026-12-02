@@ -38,7 +38,6 @@ and
 #
 - **“Are you lesbian?”** - “Not sure, but I have had a girlfriend before, now she’s my ex maybe??”
 - **”Are you still thinking about her?”** - “Yes, for the entire month of September and I miss her😢😢”
-- At first, she was both pansexual and a lesbian, while I was both aroace and bisexual. After we broke up, she identified as aromantic, while I am an aroace, transgender man and bisexual.
 
 # APH
 <div align="center">
@@ -55,10 +54,11 @@ and
 # DW
 <div align="center">
 <summary>Shelly, Dessa Fictkins, Waxwell and Soulvester Kins ! Doubles iwec</summary>
-<summary>s*ulb*sket, fl*meknight and B*rryFunny dniuf</summary>
+<summary>s*ulb*sket, fl*meknight, B*rryFunny, Fl*meangry and Fl*meink dniuf</summary>
 <summary>My ship : All Sprout ships and All Waxwell ships (except minors)</summary>
 <summary>Fav ship : BasketCookie</summary>
 <summary>FAV RAREPAIR SHIPS : FlowerTissue, BalloonOrnament, CandyKnight, CandleSyringe and BerryCandle</summary>
+<summary>if my ships on your DNI, ok I won't int w u.</summary>
 <summary>RP is allowed, but not when I’m mad/upset or sad</summary>
 </div>
 
