@@ -1,5 +1,4 @@
 # IM ENGLAND FICTKIN/YUME AND CANADA YUME! SOFTSHARING !!
-*IM NOT SPAIN YUME ! I JUST SHIP HIM WITH MY OC !*
 ![england](https://cdn.phototourl.com/anon/2026-11-29-aec0d3f0-9e35-4aa4-ad82-81ad49dddf2d.jpg)
 <div align="center">
 
@@ -11,10 +10,6 @@
 
 <a href="https://pronouns.cc/@w4divcapsulon">
   my prns.cc
-</a>
-and
-<a href="https://pronouns.cc/@w4divcapsulon/Morocco">
-  APH oc prns.cc
 </a>
 
 <br>
@@ -44,7 +39,6 @@ and
 <summary>Ewewew I’m France’s haters number 1😡😡👎👎 ok js kidding, I just rlly dislike him.</summary>
 <summary>England Fictkin, Canada and Italy Kins !</summary>
 <summary>USUK, FrUS, Engcan, Fracan, Caname dni.</summary>
-<summary>My APH main oc is Morocco !🍵 Main Yumeship is SpaMor !!🇪🇸🇲🇦</summary>
 <summary>RP is allowed, but not when I’m mad/upset or sad</summary>
 </div>
 
@@ -73,4 +67,5 @@ and
 <summary>Do not block me without a reason.</summary>
 <summary>I love shipping rarepairs, ok.</summary>
 <summary>This might sound strange, but I’m afraid of balloons. ok. a little balloonphobia i guess.</summary>
-<summary>I ABSOLUTELY HATE PINEAPPLE. IF SOMEONE OFFERS ME PINEAPPLE, I MIGHT TELL THEM TO TAKE IT AWAY OR I MIGHT JUST LEAVE THE GAME AND DISAPPEARS FOR A WHILE. OK SOUND STRANGE. . .</summary>
+<summary>I ABSOLUTELY VERY VERY HATE PINEAPPLE...</summary>
+<summary>I always making new ocs and delete the old one if the old oc still here That's mean I like that oc and don't want to delete it !!</summary>
