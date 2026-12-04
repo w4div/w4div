@@ -31,7 +31,7 @@ and
 <br>
 
 #
-- **“Are you lesbian?”** - “Not sure, but I have had a girlfriend before, now she’s my ex maybe??”
+- **“Are you lesbian?”** - “Not sure, but I have had a girlfriend before.”
 - **”Are you still thinking about her?”** - “Yes, for the entire month of September and I miss her😢😢”
 
 # APH
