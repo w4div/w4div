@@ -36,7 +36,7 @@ and
 
 # APH
 <div align="center">
-<summary>Ewewew I’m France’s haters number 1😡😡👎👎 ok js kidding, I just rlly dislike him.</summary>
+<summary>Ewewew I’m France’s haters number 1😡😡👎👎 ok js kidding, I just VERY dislike him.</summary>
 <summary>England Fictkin, Canada and Italy Kins !</summary>
 <summary>USUK, FrUS, Engcan, Fracan, Caname dni.</summary>
 <summary>RP is allowed, but not when I’m mad/upset or sad</summary>
