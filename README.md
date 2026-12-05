@@ -1,4 +1,4 @@
-# IM ENGLAND FICTKIN/YUME AND CANADA YUME! SOFTSHARING !!
+# IM ENGLAND AND CANADA YUME! SOFTSHARING !!
 ![england](https://cdn.phototourl.com/anon/2026-11-29-aec0d3f0-9e35-4aa4-ad82-81ad49dddf2d.jpg)
 <div align="center">
 
