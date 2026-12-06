@@ -46,7 +46,7 @@ and
 <summary>England Fictkin, Canada and Italy Kins !</summary>
 <summary>USUK, FrUS, Engcan, Fracan, Caname dni</summary>
 <summary>My oc is Principality of Andorra or Andorra 🇦🇩! In case you didn't know, this country is located between France and Spain !</summary>
-<summary>and also sometimes my usual pony is Andorra !!</summary>
+<summary>and also sometimes my usual pony is Andorra!!</summary>
 <summary>RP is allowed, but not when I’m mad/upset or sad</summary>
 </div>
 
