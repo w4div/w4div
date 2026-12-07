@@ -1,5 +1,5 @@
 # IM ENGLAND FICTKIN. HES SO ME OK
-![england](https://kommodo.ai/i/msTP3t0BG5ehPG74A9IU)
+![england](https://cdn.phototourl.com/anon/2026-12-07-bf409995-5917-44b7-a2cb-536e22bb4fd1.png)
 <div align="center">
 
 <a href="https://phillipacapsul0n.atabook.org/">
