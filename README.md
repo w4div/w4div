@@ -66,7 +66,7 @@ and
 #
 <div align="center">
   <details>
-    <summary>🐾🍵</summary>
+    <summary>🌨️🤍</summary>
     <br>
     <a href="https://github.com/pt-fashion">
      pt-fashion
