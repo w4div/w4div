@@ -43,16 +43,12 @@ and
 
 <br>
 
-#
-- **“Are you lesbian?”** - “Not sure, but I have had a lover that is a female before.”
-- **”Are you still thinking about her?”** - “Yes, for the entire month of September and I miss her😢😢”
-
 # APH
 <div align="center">
 <summary>Ewewew I’m France’s haters number 1😡😡👎👎 ok js kidding, I just VERY dislike him.</summary>
 <summary>England Fictkin, Canada and Italy Kins !</summary>
 <summary>USUK, FrUS, Engcan, Fracan, Caname dni</summary>
-<summary>My oc is Principality of Andorra or Andorra 🇦🇩! In case you didn't know, this country is located between France and Spain !</summary>
+<summary>My oc is Principality of Andorra or Andorra ! In case you didn't know, this country is located between France and Spain !</summary>
 <summary>and also sometimes my usual pony is Andorra!!</summary>
 <summary>RP is allowed, but not when I’m mad/upset or sad</summary>
 </div>
