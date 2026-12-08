@@ -63,20 +63,23 @@ and
 <div align="center">
   <details>
     <summary>🌨️🤍</summary>
-    <br>
-    <a href="https://github.com/pt-fashion">
-     pt-fashion
-    </a>
-    <br>
     
-![coolestpony](https://cdn.phototourl.com/anon/2026-11-30-4e99939f-1cea-4a41-b3a3-93688b7ca4dc.jpg) Voidirusbli is my old user !
+  ![coolestpony](https://cdn.phototourl.com/anon/2026-11-30-4e99939f-1cea-4a41-b3a3-93688b7ca4dc.jpg) Voidirusbli is my old user !
   </details>
 </div>
 
+<div align="center">
+  <details>
+    <summary>🤍❄️</summary>
+    
+# About Me!
+I’m 13 ! 15+ iwec.
+My Irl name is **SaiMai** or short one is **Mai**. unless close do not call me **SaiMai**, it makes me uncomf.
+Two things that you should know me. **I HATE PINEAPPLES VERY MUCH** and **IM SCARED OF BALLOONS** !!
+I’m **Trans boy**, **Aroace** and **Bisexual**, but my classmates ship me and my male bsf and.. it makes me **uncomf** so I don’t care if they ship me with him.
+My pronouns is **She/her** and **He/Him**
 #
 <summary>feel free to c*h me !, w2i, w2ship/w2shipwithmyoc, Do not copy/inspo/cover, problematic/dark/pro/kidshippers or pedos/zoophiles dni, racisms/racists dni, homophobias/Transphobias dni.</summary>
 <summary>Do not block me without a reason.</summary>
 <summary>I love shipping rarepairs, ok.</summary>
-<summary>This might sound strange, but I’m afraid of balloons. ok. a little balloonphobia i guess.</summary>
-<summary>I ABSOLUTELY VERY VERY HATE PINEAPPLE...</summary>
 <summary>I always making new ocs and delete the old one if the old oc still here That's mean I like that oc and don't want to delete it !!</summary>
