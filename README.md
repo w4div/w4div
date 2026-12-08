@@ -75,8 +75,11 @@ and
 # About Me!
 I’m 13 ! 15+ iwec.
 My Irl name is **SaiMai** or short one is **Mai**. unless close do not call me **SaiMai**, it makes me uncomf.
+
 Two things that you should know me. **I HATE PINEAPPLES VERY MUCH** and **IM SCARED OF BALLOONS** !!
+
 I’m **Trans boy**, **Aroace** and **Bisexual**, but my classmates ship me and my male bsf and.. it makes me **uncomf** so I don’t care if they ship me with him.
+
 My pronouns is **She/her** and **He/Him**
   </details>
 </div>
