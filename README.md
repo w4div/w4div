@@ -78,6 +78,8 @@ My Irl name is **SaiMai** or short one is **Mai**. unless close do not call me *
 Two things that you should know me. **I HATE PINEAPPLES VERY MUCH** and **IM SCARED OF BALLOONS** !!
 I’m **Trans boy**, **Aroace** and **Bisexual**, but my classmates ship me and my male bsf and.. it makes me **uncomf** so I don’t care if they ship me with him.
 My pronouns is **She/her** and **He/Him**
+  </details>
+</div>
 #
 <summary>feel free to c*h me !, w2i, w2ship/w2shipwithmyoc, Do not copy/inspo/cover, problematic/dark/pro/kidshippers or pedos/zoophiles dni, racisms/racists dni, homophobias/Transphobias dni.</summary>
 <summary>Do not block me without a reason.</summary>
