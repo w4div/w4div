@@ -27,6 +27,12 @@
 
 <br>
 
+<a href="https://pin.it/2gmdLMqre">
+  Pinterest
+</a>
+
+<br>
+
 <a href="https://github.com/w4div/w4divOCS.git">
    OC(s)
 </a>
