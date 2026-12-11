@@ -88,6 +88,8 @@ and
 # About Me!
 I’m 13 ! 15+ iwec. My Irl name is **SaiMai** or short one is **Mai**. unless close do not call me **SaiMai**, it makes me uncomf.
 
+I’m from **Thailand** ! My favorite Country is **United Kingdom/England** ! *(including Hetalia)*
+
 Two things that you should know about me. **I HATE PINEAPPLES VERY MUCH** and **IM SCARED OF BALLOONS** !!
 
 I’m **Trans boy**, **Aroace** and **Bisexual**, but my classmates ship me and my male bsf and.. it makes me **uncomf** so I don’t care if they ship me with him. But I HATE WHEN THEY SHIP ME WITH MY *COUSIN* AND I see him as *both* a **cousin** and a **younger brother** to me IM SO ***UNCOMF*** WITH THAT as i see him as younger brother.. YOU *(I mean my **classmates** not you)* CANT just shipping me with him Because he’s like another family to me just not by blood.. sigh.. and he’s 11
