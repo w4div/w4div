@@ -1,4 +1,4 @@
-# ENGLAND FICTKIN/CANADA & ITALY KIN DBLS IWEC
+# ENGLAND FICTKIN/CANADA & ITALY KINS DBLS IWEC
 ![england](https://cdn.phototourl.com/anon/2026-12-07-75dc6b32-6005-440d-98ae-71fb5ff20292.png)
 <div align="center">
 
