@@ -1,4 +1,4 @@
-# ENGLAND FICTKIN/CANADA & ITALY KINS DBLS IWEC
+# ENGLAND FICTKIN/CANADA KIN DBLS IWEC
 ![england](https://cdn.phototourl.com/anon/2026-12-07-75dc6b32-6005-440d-98ae-71fb5ff20292.png)
 <div align="center">
 
@@ -58,7 +58,7 @@ and
 # APH
 <div align="center">
 <summary>Ewewew I’m France’s haters number 1😡😡👎👎 ok js kidding, I just VERY dislike him.</summary>
-<summary>England Fictkin, Canada and Italy Kins !</summary>
+<summary>England Fictkin and Canada kin ! Italy as fav !</summary>
 <summary>USUK, FrUS, Engcan, Fracan, Caname dni</summary>
 <summary>My oc is Principality of Andorra or Andorra ! In case you didn't know, this country is located between France and Spain !</summary>
 <summary>and also sometimes my usual pony is Andorra!!</summary>
