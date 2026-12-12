@@ -9,7 +9,7 @@
 <br>
 
 <a href="https://pronouns.cc/@w4divcapsulon">
-  my prns.cc
+  prns.cc
 </a>
 
 <br>
