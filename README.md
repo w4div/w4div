@@ -65,7 +65,7 @@ and
 <summary>RP is allowed, but not when I’m mad/upset or sad</summary>
 
 <details>
-    <summary>❔</summary>
+    <summary>❔ READ THIS PLS especially pt-fandom !</summary>
   
 # Plus
 okie I was checking **pt-fandom** if here have my user and I clicked **the option to report people who are problematic**. omg I was so surprised.. **aj** and **Francie** are problematic ?? but uhm.. so.. I used to say that I didn’t want to be friends with **"problematic"** people, but—well—I guess I’ll keep being friends with them (maybe). I’m not **"problematic" myself**, but it just feels a bit strange to have friends who are, doesn’t it.. ?
