@@ -68,7 +68,7 @@ and
     <summary>❔ READ THIS PLS especially pt-fandom !</summary>
   
 # abt oomfs
-okie I was checking **pt-fandom** if here have my user and I clicked **the option to report people who are problematic**. omg I was so surprised.. **aj** and **Francie** are problematic ?? but uhm.. so.. I used to say that I didn’t want to be friends with **"problematic"** people, but—well—I guess I’ll keep being friends with them (maybe). I’m not **"problematic" myself**, but it just feels a bit strange to have friends who are, doesn’t it.. ? :<
+okie I was checking **pt-fandom** if here have my user and I clicked **the option to report people who are problematic**. omg I was so surprised.. **aj** and **Francie** are problematic ?? but uhm.. so.. I used to say that I didn’t want to be friends with **"problematic"** people, but—well—I guess I’ll keep being friends with them *(maybe)*. I’m not **"problematic" myself**, but it just feels a bit strange to have friends who are, doesn’t it.. ?
 </details>
 
 </div>
