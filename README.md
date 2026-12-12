@@ -86,7 +86,7 @@ and
     <summary>🤍</summary>
     
 # About Me!
-I’m 13 ! 15+ iwec. My Irl name is **SaiMai** or short one is **Mai**. unless close do not call me **SaiMai**, it makes me uncomf. I’m from **Thailand** ! My favorite Country is **United Kingdom/England** ! *(including Hetalia)*.
+I’m 13 ! 15+ iwec. My Irl name is **SaiMai** or short one is **Mai**. unless close do not call me **SaiMai**, it makes me uncomf. I’m from **Thailand** ! My favorite Country is **United Kingdom/England** ! *(including Hetalia)*. ***ISFP-T***.
 
 I want online friendsss but I have ***social anxiety***😥😥😥 & Two things that you should know about me. **I HATE PINEAPPLES VERY MUCH** and **IM SCARED OF BALLOONS** !!
 
