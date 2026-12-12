@@ -75,7 +75,7 @@ and
 #
 <div align="center">
   <details>
-    <summary>🌨️🤍</summary>
+    <summary>🐾</summary>
     
   ![coolestpony](https://cdn.phototourl.com/anon/2026-11-30-4e99939f-1cea-4a41-b3a3-93688b7ca4dc.jpg) Voidirusbli is my old user !
   </details>
@@ -83,7 +83,7 @@ and
 
 <div align="center">
   <details>
-    <summary>🤍❄️</summary>
+    <summary>🤍</summary>
     
 # About Me!
 I’m 13 ! 15+ iwec. My Irl name is **SaiMai** or short one is **Mai**. unless close do not call me **SaiMai**, it makes me uncomf. I’m from **Thailand** ! My favorite Country is **United Kingdom/England** ! *(including Hetalia)*.
