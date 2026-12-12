@@ -106,7 +106,7 @@ My classmates ship me and my male bsf and.. it makes me **uncomf** so I don’t 
 </div>
 
 #
-<summary>feel free to c*h me !, w2i, w2ship/w2shipwithmyoc, Do not copy/inspo/cover, problematic/dark/pro/kidshippers or pedos/zoophiles dni, racisms/racists dni, homophobias/Transphobias dni.</summary>
+<summary>feel free to c*h me !, w2i, w2ship, Do not copy/inspo/cover, problematic/dark/pro/kidshippers or pedos/zoophiles dni, racisms/racists dni, homophobias/Transphobias dni.</summary>
 <summary>Do not block me without a reason.</summary>
 <summary>I love shipping rarepairs, ok.</summary>
 <summary>I always making new ocs and delete the old one if the old oc still here That's mean I like that oc and don't want to delete it !!</summary>
