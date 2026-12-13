@@ -59,13 +59,13 @@ and
 <div align="center">
 <summary>Ewewew I’m France’s haters number 1😡😡👎👎 ok js kidding, I just VERY dislike him.</summary>
 <summary>England Fictkin and Canada kin ! Italy as fav !</summary>
-<summary>USUK, FrUS, Engcan, Fracan, Caname, Spamano, Pruger dni</summary>
+<summary>USUK, FrUS, Engcan, Fracan, Caname, Spamano, Gercest, Itacest dni</summary>
 <summary>My oc is Principality of Andorra or Andorra ! In case you didn't know, this country is located between France and Spain !</summary>
 <summary>and also sometimes my usual pony is Andorra!!</summary>
 <summary>RP is allowed, but not when I’m mad/upset or sad</summary>
 
 <details>
-    <summary>❔ READ THIS PLS especially pt-fandom !</summary>
+    <summary>❔ READ THIS PLS !</summary>
   
 # abt oomfs
 okie I was checking **pt-fandom** if here have my user and I clicked **the option to report people who are problematic**. omg I was so surprised.. **aj** and **Francie** are problematic ?? but uhm.. so.. I used to say that I didn’t want to be friends with **"problematic"** people, but—well—I guess I’ll keep being friends with them *(maybe)*. I’m not **"problematic" myself**, but it just feels a bit strange to have friends who are, doesn’t it.. ?
