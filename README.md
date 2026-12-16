@@ -23,12 +23,6 @@ RP is allowed !!
 
 <br>
 
-<a href="https://www.tiktok.com/@w4divv?_r=1&_t=ZS-9C17hxQfpw4">
-  TiKToK
-</a>
-
-<br>
-
 <a href="https://pin.it/2gmdLMqre">
   Pinterest
 </a>
