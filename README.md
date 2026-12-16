@@ -1,7 +1,7 @@
 # ENGLAND FICTKIN/CANADA KIN DBLS IWEC
 ![england](https://cdn.phototourl.com/anon/2026-12-07-75dc6b32-6005-440d-98ae-71fb5ff20292.png)
 <div align="center">
-
+RP is allowed !!
 <a href="https://snowvv.atabook.org/">
   atabook
 </a>
@@ -62,7 +62,6 @@ and
 <summary>USUK, FrUS, Engcan, Fracan, Caname, Spamano, Gercest, Itacest dni</summary>
 <summary>My oc is Principality of Andorra or Andorra ! In case you didn't know, this country is located between France and Spain !</summary>
 <summary>and also sometimes my usual pony is Andorra!!</summary>
-<summary>RP is allowed, but not when I’m mad/upset or sad</summary>
 
 <details>
     <summary>❔read this !</summary>
@@ -79,7 +78,6 @@ okie I was checking **pt-fandom** if here have my user and I clicked **the optio
 <summary>Fl*meknight, B*rryfunny, di*dessa and s*ulb*sket dniuf</summary>
 <summary> Dbls Dessa Fictkin/yume iwec. Dbls Waxwell kin/yume iwec.</summary>
 <summary>My oc is Phillipa Capsulon or known as Phil ! there is Phil’s GitHub (made by me) and her personality on repostitory in this GitHub</summary>
-<summary>RP is allowed, but not when I’m mad/upset or sad</summary>
 </div>
 
 #
