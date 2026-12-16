@@ -63,7 +63,7 @@ and
 <summary>Ewewew I’m France’s haters number 1😡😡👎👎 ok js kidding, I just VERY dislike him.</summary>
 <summary>England Fictkin and Canada kin ! Italy as fav !</summary>
 <summary>USUK, FrUS, Engcan, Fracan, Caname, Spamano, Gercest, Itacest dni</summary>
-<summary>My oc is Principality of Andorra or Andorra ! In case you didn't know, this country is located between France and Spain !</summary>
+<summary>My oc is Andorra ! In case you didn't know, this country is located between France and Spain !</summary>
 <summary>and also sometimes my usual pony is Andorra!!</summary>
 
 <details>
