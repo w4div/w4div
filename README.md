@@ -27,17 +27,16 @@ RP is allowed !!
   TiKToK
 </a>
 
+<br>
+
+<a href="https://www.instagram.com/sayhimklxmkeliyng?knvt=MWhranowOWRzM3lhMg=="
+   instagram
+</a>
 
 <br>
 
 <a href="https://pin.it/2gmdLMqre">
   Pinterest
-</a>
-
-<br>
-
-<a href="https://pin.it/3EX5dhAjP">
-   BobettesStar Sona Fanart !
 </a>
 
 <br>
