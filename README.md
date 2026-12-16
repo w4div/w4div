@@ -29,7 +29,7 @@ RP is allowed !!
 
 <br>
 
-<a href="https://www.instagram.com/sayhimklxmkeliyng?knvt=MWhranowOWRzM3lhMg=="
+<a href="https://www.instagram.com/sayhimklxmkeliyng"
    instagram
 </a>
 
