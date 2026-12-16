@@ -29,12 +29,6 @@ RP is allowed !!
 
 <br>
 
-<a href="https://www.instagram.com/sayhimklxmkeliyng?knvt=MWhranowOWRzM3lhMg=="
-   instagram
-</a>
-
-<br>
-
 <a href="https://pin.it/2gmdLMqre">
   Pinterest
 </a>
