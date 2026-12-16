@@ -67,10 +67,12 @@ and
 <summary>and also sometimes my usual pony is Andorra!!</summary>
 
 <details>
-    <summary>❔read this !</summary>
+    <summary>❔</summary>
 
-# abt oomfs
+# problematic friends
 okie I was checking **pt-fandom** if here have my user and I clicked **the option to report people who are problematic**. omg I was so surprised.. **aj** and **Francie** are problematic ?? but uhm.. so.. I used to say that I didn’t want to be friends with **"problematic"** people, but—well—I guess I’ll keep being friends with them *(maybe)* I’m not **"problematic" myself**, but it just feels a bit strange to have friends who are, doesn’t it.. ?
+#
+ok just... I can’t stand being ignored by my Hetalia friends or is it that I’ve never actually tried reaching out to them... ? well... I’m sorry...
 </details>
 
 </div>
