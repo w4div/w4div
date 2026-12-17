@@ -1,7 +1,8 @@
 # ENGLAND FICTKIN/CANADA KIN DBLS IWEC
 ![england](https://cdn.phototourl.com/anon/2026-12-07-75dc6b32-6005-440d-98ae-71fb5ff20292.png)
 <div align="center">
-RP is allowed !! and **CHECK MORE IN PRNS.C !!*
+
+RP is allowed !! and **CHECK MORE IN PRNS.C !!**
 
 <br>
 
