@@ -49,7 +49,7 @@ Ewewew I’m <a href="https://hetalia.fandom.com/wiki/France">France</a>‘s hat
 
 <a href="https://hetalia.fandom.com/wiki/England">England</a> Fictkin and <a href="https://hetalia.fandom.com/wiki/Canada">Canada</a> kin ! <a href="https://hetalia.fandom.com/wiki/Italy">Italy</a> as fav !
 
-My oc is Andorra ! In case you didn't know, this country is located between <a href="https://en.wikipedia.org/wiki/France">France</a> and <a href="https://en.wikipedia.org/wiki/Spain">Spain</a> !
+My oc is <a href="https://en.wikipedia.org/wiki/Andorra">Andorra</a> ! In case you didn't know, this country is located between <a href="https://en.wikipedia.org/wiki/France">France</a> and <a href="https://en.wikipedia.org/wiki/Spain">Spain</a> !
 and also sometimes my usual pony is Andorra!!
 
 <details>
