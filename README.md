@@ -1,7 +1,7 @@
 # ENGLAND FICTKIN/CANADA KIN DBLS IWEC
 ![england](https://cdn.phototourl.com/anon/2026-12-07-75dc6b32-6005-440d-98ae-71fb5ff20292.png)
 <div align="center">
-RP is allowed !!
+RP is allowed !! and **CHECK MORE IN PRNS.C !!*
 
 <br>
 
@@ -55,7 +55,6 @@ and
 <div align="center">
 <summary>Ewewew I’m France’s haters number 1😡😡👎👎 ok js kidding, I just VERY dislike him.</summary>
 <summary>England Fictkin and Canada kin ! Italy as fav !</summary>
-<summary>USUK, FrUS, Engcan, Fracan, Caname, Spamano, Gercest, Itacest dni</summary>
 <summary>My oc is Andorra ! In case you didn't know, this country is located between France and Spain !</summary>
 <summary>and also sometimes my usual pony is Andorra!!</summary>
 
@@ -73,7 +72,6 @@ ok just... I can’t stand being ignored by my Hetalia friends or is it that I�
 # DW
 <div align="center">
 <summary>Shelly, Dessa Fictkins, Waxwell Kin and Soulvester as fav !</summary>
-<summary>Fl*meknight, B*rryfunny, di*dessa and s*ulb*sket dniuf</summary>
 <summary> Dbls Dessa Fictkin/yume iwec. Dbls Waxwell kin/yume iwec.</summary>
 <summary>My oc is Phillipa Capsulon or known as Phil ! there is Phil’s GitHub (made by me) and her personality on repostitory in this GitHub</summary>
 </div>
