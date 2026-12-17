@@ -45,10 +45,12 @@ RP is allowed !! and **CHECK MORE IN PRNS.C !!**
 
 # APH
 <div align="center">
-<summary>Ewewew I’m France’s haters number 1😡😡👎👎 ok js kidding, I just VERY dislike him.</summary>
-<summary>England Fictkin and Canada kin ! Italy as fav !</summary>
-<summary>My oc is Andorra ! In case you didn't know, this country is located between France and Spain !</summary>
-<summary>and also sometimes my usual pony is Andorra!!</summary>
+Ewewew I’m France’s haters number 1😡😡👎👎 ok js kidding, I just VERY dislike him
+
+England Fictkin and Canada kin ! Italy as fav !
+
+My oc is Andorra ! In case you didn't know, this country is located between France and Spain !
+and also sometimes my usual pony is Andorra!!
 
 <details>
     <summary>❔</summary>
