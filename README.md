@@ -98,7 +98,7 @@ My classmates ship me and my male bsf and.. it makes me **uncomf** so I don’t 
 </div>
 
 #
-- feel free to c*h me !, w2i, w2ship, Do not copy/inspo/cover, <a href="https://en.wikipedia.org/wiki/Problematic_(term)">problematic</a>/<a href="https://fanlore.org/wiki/Darkship">darkshipper</a>/pro/kidshippers or pedo/zoophile dni, <a href="https://en.wikipedia.org/wiki/Racism">racism/racist</a> dni, homophobias/Transphobias dni.
+- feel free to c*h me !, w2i, w2ship, Do not copy/inspo/cover, <a href="https://en.wikipedia.org/wiki/Problematic_(term)">problematic</a>/<a href="https://fanlore.org/wiki/Darkship">darkshipper</a>/kidshipper or <a href="https://en.wikipedia.org/wiki/Pedophilia">pedo</a>/zoophile dni, <a href="https://en.wikipedia.org/wiki/Racism">racism/racist</a> dni, homophobias/Transphobias dni.
 - Do not block me without a reason.
 - I love shipping rarepairs, ok.
 - I always making new ocs and delete the old one if the old oc still here That's mean I like that oc and don't want to delete it.
