@@ -1,9 +1,10 @@
 # ENGLAND FICTKIN/CANADA KIN DBLS IWEC
-![england](https://cdn.phototourl.com/anon/2026-12-07-75dc6b32-6005-440d-98ae-71fb5ff20292.png)
+![england&america](https://cdn.phototourl.com/anon/2026-12-07-75dc6b32-6005-440d-98ae-71fb5ff20292.png)
 <div align="center">
 
 RP is allowed !! and **CHECK MORE IN PRNS.C !!**
 
+![england](https://cdn.phototourl.com/anon/2026-12-17-e5b39c60-cce6-4052-979b-5266a34bf386.jpg)
 <br>
 
 <a href="https://snowvv.atabook.org/">
