@@ -4,7 +4,7 @@
 
 RP is allowed !! and **CHECK MORE IN PRNS.C !!**
 
-![england](https://cdn.phototourl.com/anon/2026-12-17-e5b39c60-cce6-4052-979b-5266a34bf386.jpg)
+<img src="https://cdn.phototourl.com/anon/2026-12-17-e5b39c60-cce6-4052-979b-5266a34bf386.jpg" width"50">
 <br>
 
 <a href="https://snowvv.atabook.org/">
