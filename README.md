@@ -65,11 +65,11 @@ ok just... I can’t stand being ignored by my Hetalia friends or is it that I�
 
 # DW
 <div align="center">
-Shelly, Dessa Fictkins, Waxwell Kin and Soulvester as fav !
+<a href="https://dandys-world-robloxhorror.fandom.com/wiki/Shelly">Shelly</a>, <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Dessa">Dessa</a> Fictkins, <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Waxwell">Waxwell</a> Kin and <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Soulvester">Soulvester</a> as fav !
 
 Dbls Dessa Fictkin/yume iwec. Dbls Waxwell kin/yume iwec.
 
-My oc is Phillipa Capsulon or known as Phil ! there is <a href="https://github.com/PHILLIPACAPSULON"> Phil’s GitHub </a> (made by me) and her personality on repostitory in this GitHub
+My oc is Phillipa Capsulon or known as Phil ! there is <a href="https://github.com/PHILLIPACAPSULON">Phil’s GitHub</a> (made by me) and her personality on repostitory in this GitHub
 </div>
 
 #
@@ -88,7 +88,7 @@ My oc is Phillipa Capsulon or known as Phil ! there is <a href="https://github.c
 # About Me!
 I’m 13 ! 15+ iwec. My Irl name is **SaiMai** or short one is **Mai**. unless close do not call me **SaiMai**, it makes me uncomf. I’m from **Thailand** ! My favorite Country is **United Kingdom/England** ! *(including Hetalia)*. ***ISFP-T***.
 
-I want online friendsss but I have <a href="https://en.wikipedia.org/wiki/Social_anxiety"> social anxiety </a>😥😥😥 & Two things that you should know about me. **I HATE PINEAPPLES VERY MUCH** and **IM SCARED OF BALLOONS** !!
+I want online friendsss but I have <a href="https://en.wikipedia.org/wiki/Social_anxiety">social anxiety</a>😥😥😥 & Two things that you should know about me. **I HATE PINEAPPLES VERY MUCH** and **IM SCARED OF BALLOONS** !!
 
 I’m **Trans boy**, **Aroace** and **Bisexual**. My pronouns are **She/her** and **He/Him**
 # Vents
