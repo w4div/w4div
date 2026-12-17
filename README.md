@@ -90,7 +90,7 @@ I’m 13 ! 15+ iwec. My Irl name is **SaiMai** or short one is **Mai**. unless c
 
 I want online friendsss but I have <a href="https://en.wikipedia.org/wiki/Social_anxiety">social anxiety</a>😥😥😥 & Two things that you should know about me. **I HATE PINEAPPLES VERY MUCH** and **IM SCARED OF BALLOONS** !!
 
-I’m **Trans boy**, **Aroace** and **Bisexual**. My pronouns are **She/her** and **He/Him**
+I’m <a href="https://lgbtqia.fandom.com/wiki/Transgander">**Trans boy**</a>, <a href="https://lgbtqia.fandom.com/wiki/Aroace">**Aroace**</a> and <a href="https://lgbtqia.fandom.com/wiki/Bisexual">**Bisexual**</a>. My pronouns are **She/her** and **He/Him**
 # Vents
 My classmates ship me and my male bsf and.. it makes me **uncomf** so I don’t care if they ship me with him. But I HATE WHEN THEY SHIP ME WITH MY *COUSIN* AND I see him as *both* a **cousin** and a **younger brother** to me IM SO ***UNCOMF*** WITH THAT as i see him as younger brother.. YOU *(I mean my **classmates** not you)* CANT just shipping me with him Because he’s like another family to me just not by blood.. sigh.. and he’s 11
 
@@ -98,7 +98,7 @@ My classmates ship me and my male bsf and.. it makes me **uncomf** so I don’t 
 </div>
 
 #
-- feel free to c*h me !, w2i, w2ship, Do not copy/inspo/cover, <a href="https://en.wikipedia.org/wiki/Problematic_(term)">problematic</a>/<a href="https://fanlore.org/wiki/Darkship">darkshipper</a>/kidshipper or <a href="https://en.wikipedia.org/wiki/Pedophilia">pedo</a>/zoophile dni, <a href="https://en.wikipedia.org/wiki/Racism">racism/racist</a> dni, homophobias/Transphobias dni.
+- feel free to c*h me !, w2i, w2ship, Do not copy/inspo/cover, problematic/darkshipper</a>/kidshipper or pedo/zoophile dni, racism/racist dni, homophobias/Transphobias dni.
 - Do not block me without a reason.
 - I love shipping rarepairs, ok.
 - I always making new ocs and delete the old one if the old oc still here That's mean I like that oc and don't want to delete it.
