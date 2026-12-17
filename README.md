@@ -45,11 +45,11 @@ Color my Tree !
 
 # APH
 <div align="center">
-Ewewew I’m France‘s haters number 1😡😡👎👎 ok js kidding, I just VERY dislike him
+Ewewew I’m <a href="https://hetalia.fandom.com/wiki/France">France</a>a>‘s haters number 1😡😡👎👎 ok js kidding, I just VERY dislike him
 
 <a href="https://hetalia.fandom.com/wiki/England">England</a> Fictkin and <a href="https://hetalia.fandom.com/wiki/Canada">Canada</a> kin ! <a href="https://hetalia.fandom.com/wiki/Italy">Italy</a> as fav !
 
-My oc is Andorra ! In case you didn't know, this country is located between <a href="https://hetalia.fandom.com/wiki/France">France</a> and <a href="https://hetalia.fandom.com/wiki/Spain">Spain</a> !
+My oc is Andorra ! In case you didn't know, this country is located between <a href="https://en.wikipedia.org/wiki/France">France</a> and <a href="https://en.wikipedia.org/wiki/Spain">Spain</a> !
 and also sometimes my usual pony is Andorra!!
 
 <details>
