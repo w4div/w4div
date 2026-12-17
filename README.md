@@ -45,7 +45,7 @@ Color my Tree !
 
 # APH
 <div align="center">
-Ewewew I’m <a href="https://hetalia.fandom.com/wiki/France">France</a>a>‘s haters number 1😡😡👎👎 ok js kidding, I just VERY dislike him
+Ewewew I’m <a href="https://hetalia.fandom.com/wiki/France">France</a>‘s haters number 1😡😡👎👎 ok js kidding, I just VERY dislike him
 
 <a href="https://hetalia.fandom.com/wiki/England">England</a> Fictkin and <a href="https://hetalia.fandom.com/wiki/Canada">Canada</a> kin ! <a href="https://hetalia.fandom.com/wiki/Italy">Italy</a> as fav !
 
