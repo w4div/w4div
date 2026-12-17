@@ -37,16 +37,6 @@ RP is allowed !! and **CHECK MORE IN PRNS.C !!**
 
 <br>
 
-<a href="https://github.com/w4div/w4divOCS.git">
-   OC(s)
-</a>
-and
-<a href="https://github.com/PHILLIPACAPSULON">
-   Phil’s GitHub/Oc’s GitHub
-</a>
-
-<br>
-
 <a href="https://colormytree.net/t/qxUDy2">
    Color my Tree !
 </a>
@@ -73,9 +63,10 @@ ok just... I can’t stand being ignored by my Hetalia friends or is it that I�
 
 # DW
 <div align="center">
-<summary>Shelly, Dessa Fictkins, Waxwell Kin and Soulvester as fav !</summary>
-<summary> Dbls Dessa Fictkin/yume iwec. Dbls Waxwell kin/yume iwec.</summary>
-<summary>My oc is Phillipa Capsulon or known as Phil ! there is Phil’s GitHub (made by me) and her personality on repostitory in this GitHub</summary>
+Shelly, Dessa Fictkins, Waxwell Kin and Soulvester as fav !
+
+Dbls Dessa Fictkin/yume iwec. Dbls Waxwell kin/yume iwec.
+My oc is Phillipa Capsulon or known as Phil ! there is <a href="https://github.com/PHILLIPACAPSULON"> Phil’s GitHub </a> (made by me) and her personality on repostitory in this GitHub
 </div>
 
 #
