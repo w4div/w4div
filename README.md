@@ -8,37 +8,37 @@ RP is allowed !! and **CHECK MORE IN PRNS.C !!**
 <br>
 
 <a href="https://snowvv.atabook.org/">
-  atabook
+atabook
 </a>
 
 <br>
 
 <a href="https://pronouns.cc/@w4divcapsulon">
-  prns.cc
+prns.cc
 </a>
 
 <br>
 
 <a href="https://discordid.netlify.app/?id=1503729158365380714">
-  Discord
+Discord
 </a>
 
 <br>
 
 <a href="https://www.tiktok.com/@w4divv?_r=1&_t=ZS-9C17hxQfpw4">
-   TikTok
+TikTok
 </a>
 
 <br>
 
 <a href="https://pin.it/2gmdLMqre">
-  Pinterest
+Pinterest
 </a>
 
 <br>
 
 <a href="https://colormytree.net/t/qxUDy2">
-   Color my Tree !
+Color my Tree !
 </a>
 
 <br>
@@ -88,7 +88,7 @@ My oc is Phillipa Capsulon or known as Phil ! there is <a href="https://github.c
 # About Me!
 I’m 13 ! 15+ iwec. My Irl name is **SaiMai** or short one is **Mai**. unless close do not call me **SaiMai**, it makes me uncomf. I’m from **Thailand** ! My favorite Country is **United Kingdom/England** ! *(including Hetalia)*. ***ISFP-T***.
 
-I want online friendsss but I have ***social anxiety***😥😥😥 & Two things that you should know about me. **I HATE PINEAPPLES VERY MUCH** and **IM SCARED OF BALLOONS** !!
+I want online friendsss but I have <a href="https://en.wikipedia.org/wiki/Social_anxiety"> social anxiety </a>😥😥😥 & Two things that you should know about me. **I HATE PINEAPPLES VERY MUCH** and **IM SCARED OF BALLOONS** !!
 
 I’m **Trans boy**, **Aroace** and **Bisexual**. My pronouns are **She/her** and **He/Him**
 # Vents
