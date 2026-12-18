@@ -1,6 +1,5 @@
 # ENGLAND FICTKIN/CANADA KIN DBLS IWEC
-
-![UK flag](https://cdn.phototourl.com/anon/2026-12-18-e5e6cfb0-f7c0-4602-a370-1d0bbd86047d.png)
+<img src="https://cdn.phototourl.com/anon/2026-12-18-e5e6cfb0-f7c0-4602-a370-1d0bbd86047d.png" width="100">
 
 
 <div align="center">
