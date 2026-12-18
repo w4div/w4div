@@ -89,7 +89,7 @@ My oc is Phillipa Capsulon or known as Phil ! there is <a href="https://github.c
     <summary>🤍</summary>
     
 # About Me!
-I’m 13 ! 15+ iwec. My Irl name is **SaiMai** or short one is **Mai**. unless close do not call me **SaiMai**, it makes me uncomf. I’m from **Thailand** ! My favorite Country is **United Kingdom/England** ! *(including Hetalia)*. ***ISFP-T***.
+I’m 13 ! 15+ iwec. My Irl name is **SaiMai** or short one is **Mai**. unless close do not call me **SaiMai**, it makes me uncomf. I’m from **Thailand** ! My favorite Country is **United Kingdom/England** ! *(including Hetalia)*. <a href="https://www.16personalities.com/isfp-personality">***ISFP-T***</a>.
 
 I want online friendsss but I have <a href="https://en.wikipedia.org/wiki/Social_anxiety">social anxiety</a>😥😥😥 & Two things that you should know about me. **I HATE PINEAPPLES VERY MUCH** and **IM SCARED OF BALLOONS** !!
 
