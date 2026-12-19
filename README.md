@@ -7,7 +7,7 @@ England awww so moe very moe awww awwww
 
 <img src="https://cdn.phototourl.com/anon/2026-12-18-2ca37a4f-6d8f-47ba-90aa-4dc775bc59bd.jpg" width="50">
 
-RP is allowed !! and **CHECK MORE IN PRNS.C !!**
+RP is allowed !! and **CHECK MORE IN PRNS.CC !!**
 
 <img src="https://cdn.phototourl.com/anon/2026-12-17-e5b39c60-cce6-4052-979b-5266a34bf386.jpg" width="50">
 <br>
