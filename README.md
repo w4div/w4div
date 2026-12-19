@@ -93,6 +93,9 @@ My oc is Phillipa Capsulon or known as Phil ! there is <a href="https://github.c
 # About Me!
 I’m 13 ! 15+ iwec. My Irl name is **SaiMai** or short one is **Mai**. unless close do not call me **SaiMai**, it makes me uncomf. I’m from **Thailand** ! My favorite Country is **United Kingdom/England** ! *(including Hetalia)*. <a href="https://www.16personalities.com/isfp-personality">***ISFP-T***</a>.
 
+I love Drawing😳😳😳 My hobbies is Drawing, listen to music, play games and more. My favorite Songs is **Sweet Boy** - Malcolm Todd and **Erica Western Teleport** - Emperor X😳😳😳
+
+
 I want online friendsss but I have <a href="https://en.wikipedia.org/wiki/Social_anxiety">social anxiety</a>😥😥😥 & Two things that you should know about me. **I HATE PINEAPPLES VERY MUCH** and **IM SCARED OF BALLOONS** !!
 
 I’m <a href="https://lgbtqia.fandom.com/wiki/Transgander">**Trans boy**</a>, <a href="https://lgbtqia.fandom.com/wiki/Aroace">**Aroace**</a> and <a href="https://lgbtqia.fandom.com/wiki/Bisexual">**Bisexual**</a>. My pronouns are **She/her** and **He/Him**
