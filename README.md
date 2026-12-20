@@ -107,7 +107,6 @@ My classmates ship me and my male bsf and.. it makes me **uncomf** so I don’t 
 
 #
 - feel free to c*h me !, w2i, w2ship, Do not copy/inspo/cover, problematic/darkshipper</a>/kidshipper or pedo/zoophile dni, racism/racist dni, homophobias/Transphobias dni.
-- Do not block me without a reason.
 - I love shipping rarepairs, ok.
 - I always making new ocs and delete the old one if the old oc still here That's mean I like that oc and don't want to delete it.
 - One of my struggles is being friends with problematic people. I don't jump to conclusions or judge anyone without solid proof, so I only see them that way once there's clear evidence. Still, it makes me feel a bit uneasy since I'm not problematic myself, and I’m worried they’ll unfriend or ignore me if they find out I know. and I know it’s wrong to being friends with problematic, I just don’t want them to hate or dislike me and I’m too scared to unfriend them because I always overthink about it.
