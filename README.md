@@ -3,6 +3,7 @@
 # ENGLAND FICTKIN/CANADA KIN
 
 <img src="https://cdn.phototourl.com/anon/2026-12-18-e5e6cfb0-f7c0-4602-a370-1d0bbd86047d.png" width="350"><img src="https://cdn.phototourl.com/anon/2026-12-18-e5e6cfb0-f7c0-4602-a370-1d0bbd86047d.png" width="350">
+
 ISFP-T, I’m kinda shy. do not kiss me without reason or saying anything, it makes me scared😨😨
 
 England awww so moe very moe awww awwww
