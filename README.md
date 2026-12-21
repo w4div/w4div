@@ -4,7 +4,7 @@
 
 <img src="https://cdn.phototourl.com/anon/2026-12-18-e5e6cfb0-f7c0-4602-a370-1d0bbd86047d.png" width="350"><img src="https://cdn.phototourl.com/anon/2026-12-18-e5e6cfb0-f7c0-4602-a370-1d0bbd86047d.png" width="350">
 
-ISFP-T, I’m kinda shy. do not kiss me without reason or saying anything, it makes me scared😨😨
+ISFP-T. I’m kinda shy, having social anxiety and cannot makes friends in games cuz got scared to talk
 
 England awww so moe very moe awww awwww
 
