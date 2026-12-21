@@ -1,5 +1,6 @@
-# ENGLAND FICTKIN/CANADA KIN
 <div align="center">
+
+# ENGLAND FICTKIN/CANADA KIN
 
 <img src="https://cdn.phototourl.com/anon/2026-12-18-e5e6cfb0-f7c0-4602-a370-1d0bbd86047d.png" width="350"><img src="https://cdn.phototourl.com/anon/2026-12-18-e5e6cfb0-f7c0-4602-a370-1d0bbd86047d.png" width="350">
 
@@ -52,11 +53,11 @@ Color my Tree !
 
 # APH
 <div align="center">
-Ewewew I’m <a href="https://hetalia.fandom.com/wiki/France">France</a>‘s n1 hater😡😡👎👎 ok js kidding, I just VERY dislike him
+Ewewew I’m France‘s n1 hater😡😡👎👎 ok js kidding, I just VERY dislike him
 
-<a href="https://hetalia.fandom.com/wiki/England">England</a> Fictkin and <a href="https://hetalia.fandom.com/wiki/Canada">Canada</a> kin ! <a href="https://hetalia.fandom.com/wiki/Italy">Italy</a> as fav !
+Englan Fictkin and Canada kin ! Ital as fav !
 
-My oc is <a href="https://en.wikipedia.org/wiki/Andorra">Andorra</a> ! In case you didn't know, this country is located between <a href="https://en.wikipedia.org/wiki/France">France</a> and <a href="https://en.wikipedia.org/wiki/Spain">Spain</a> !
+My oc is Andorra ! In case you didn't know, this country is located between France and Spain !
 and also sometimes my usual pony is Andorra!!
 
 <details>
@@ -93,7 +94,8 @@ My oc is Phillipa Capsulon or known as Phil ! there is <a href="https://github.c
     <summary>🤍</summary>
     
 # About Me!
-I’m 13 ! 15+ iwec. My Irl name is **SaiMai** or short one is **Mai**. unless close do not call me **SaiMai**, it makes me uncomf. I’m from **Thailand** ! My favorite Country is **United Kingdom/England** ! *(including Hetalia)*. <a href="https://www.16personalities.com/isfp-personality">***ISFP-T***</a>.
+I’m 13 ! 15+ iwec. My Irl name is **SaiMai** or short one is **Mai**. unless close do not call me **SaiMai**, it makes me uncomf. I’m from **Thailand** ! My favorite Country is **United Kingdom/England** ! *(including Hetalia)*. 
+
 
 I love Drawing😳😳😳 My hobbies is Drawing, listen to music, play games and more. My favorite Songs is **Sweet Boy** - Malcolm Todd and **Erica Western Teleport** - Emperor X😳😳😳
 
