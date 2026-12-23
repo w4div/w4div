@@ -1,6 +1,6 @@
 <div align="center">
 
-# ENGLAND FICTKIN/CANADA KIN
+# <sup><sub>ENGLAND FICTKIN/CANADA KIN</sub></sup>
 
 <img src="https://cdn.phototourl.com/anon/2026-12-18-e5e6cfb0-f7c0-4602-a370-1d0bbd86047d.png" width="350"><img src="https://cdn.phototourl.com/anon/2026-12-18-e5e6cfb0-f7c0-4602-a370-1d0bbd86047d.png" width="350">
 
@@ -13,6 +13,7 @@
 <sup><sub>RP is allowed !! and **CHECK MORE IN PRNS.CC !!** </sub></sup>
 
 <img src="https://cdn.phototourl.com/anon/2026-12-17-e5b39c60-cce6-4052-979b-5266a34bf386.jpg" width="50">
+<sup><sub>
 <br>
 
 <a href="https://snowvv.atabook.org/">
@@ -50,10 +51,11 @@ Color my Tree !
 </a>
 
 <br>
+</sub></sup>
 
-## Do not block me without a reason !
+## <sup><sub>Do not block me without a reason !</sub></sup>
 
-# APH
+# <sup><sub>APH</sub></sup>
 <div align="center">
 <sup><sub>Ewewew I’m France‘s n1 hater😡😡👎👎 ok js kidding, I just VERY dislike him</sub></sup>
 
@@ -64,7 +66,7 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 
 </div>
 
-# DW
+# <sup><sub>DW</sub></sup>
 <div align="center">
 <sup><sub><a href="https://dandys-world-robloxhorror.fandom.com/wiki/Shelly">Shelly</a>, <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Dessa">Dessa</a> Fictkins, <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Waxwell">Waxwell</a> Kin and <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Soulvester">Soulvester</a> as fav !</sub></sup>
 
