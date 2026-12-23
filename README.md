@@ -4,13 +4,13 @@
 
 <img src="https://cdn.phototourl.com/anon/2026-12-18-e5e6cfb0-f7c0-4602-a370-1d0bbd86047d.png" width="350"><img src="https://cdn.phototourl.com/anon/2026-12-18-e5e6cfb0-f7c0-4602-a370-1d0bbd86047d.png" width="350">
 
-ISFP-T. I’m kinda shy, having social anxiety and cannot makes friends in games cuz got scared to talk
+<sup><sub>ISFP-T. I’m kinda shy, having social anxiety and cannot makes friends in games cuz got scared to talk</sub></sup>
 
-England awww so moe very moe awww awwww
+<sup><sub>England awww so moe very moe awww awwww</sub></sup>
 
 <img src="https://cdn.phototourl.com/anon/2026-12-18-2ca37a4f-6d8f-47ba-90aa-4dc775bc59bd.jpg" width="50">
 
-RP is allowed !! and **CHECK MORE IN PRNS.CC !!**
+<sup><sub>RP is allowed !! and **CHECK MORE IN PRNS.CC !!** </sub></sup>
 
 <img src="https://cdn.phototourl.com/anon/2026-12-17-e5b39c60-cce6-4052-979b-5266a34bf386.jpg" width="50">
 <br>
@@ -55,33 +55,24 @@ Color my Tree !
 
 # APH
 <div align="center">
-Ewewew I’m France‘s n1 hater😡😡👎👎 ok js kidding, I just VERY dislike him
+<sup><sub>Ewewew I’m France‘s n1 hater😡😡👎👎 ok js kidding, I just VERY dislike him</sub></sup>
 
-Englan Fictkin and Canada kin ! Ital as fav !
+<sup><sub>England Fictkin and Canada kin ! Italy as fav !</sub></sup>
 
-My oc is Andorra ! In case you didn't know, this country is located between France and Spain !
-and also sometimes my usual pony is Andorra!!
-
-<details>
-    <summary>❔</summary>
-
-# problematic friends
-okie I was checking **pt-fandom** if here have my user and I clicked **the option to report people who are problematic**. omg I was so surprised.. **aj** and **Francie** are problematic ?? but uhm.. so.. I used to say that I didn’t want to be friends with **"problematic"** people, but—well—I guess I’ll keep being friends with them *(maybe)* I’m not **"problematic" myself**, but it just feels a bit strange to have friends who are, doesn’t it.. ?
-#
-ok just... I can’t stand being ignored by my Hetalia friends or is it that I’ve never actually tried reaching out to them... ? well... I’m sorry...
-</details>
+<sup><sub>My oc is Andorra ! In case you didn't know, this country is located between France and Spain !
+and also sometimes my usual pony is Andorra !!</sub></sup>
 
 </div>
 
 # DW
 <div align="center">
-<a href="https://dandys-world-robloxhorror.fandom.com/wiki/Shelly">Shelly</a>, <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Dessa">Dessa</a> Fictkins, <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Waxwell">Waxwell</a> Kin and <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Soulvester">Soulvester</a> as fav !
+<sup><sub><a href="https://dandys-world-robloxhorror.fandom.com/wiki/Shelly">Shelly</a>, <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Dessa">Dessa</a> Fictkins, <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Waxwell">Waxwell</a> Kin and <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Soulvester">Soulvester</a> as fav !</sub></sup>
 
-Dbls Dessa Fictkin/yume iwec. Dbls Waxwell kin/yume iwec.
+<sup><sub>Dbls Dessa Fictkin/yume iwec. Dbls Waxwell kin/yume iwec.</sub></sup>
 
-My oc is Phillipa Capsulon or known as Phil ! there is <a href="https://github.com/PHILLIPACAPSULON">Phil’s GitHub</a> (made by me) and her personality on repostitory in this GitHub
+<sup><sub>My oc is Phillipa Capsulon or known as Phil ! there is <a href="https://github.com/PHILLIPACAPSULON">Phil’s GitHub</a> (made by me) and her personality on repostitory in this GitHub</sub></sup>
 
-I’m gonna kill everyone if I see whitewashed Ginger AGAIN /j
+<sup><sub>I’m gonna kill everyone if I see whitewashed Ginger AGAIN /j</sub></sup>
 </div>
 
 #
@@ -89,7 +80,7 @@ I’m gonna kill everyone if I see whitewashed Ginger AGAIN /j
   <details>
     <summary>🐾</summary>
     
-  ![coolestpony](https://cdn.phototourl.com/anon/2026-11-30-4e99939f-1cea-4a41-b3a3-93688b7ca4dc.jpg) Voidirusbli is my old user !
+  ![coolestpony](https://cdn.phototourl.com/anon/2026-11-30-4e99939f-1cea-4a41-b3a3-93688b7ca4dc.jpg) <sup><sub>Voidirusbli is my old user !</sub></sup>
   </details>
 </div>
 
@@ -98,23 +89,31 @@ I’m gonna kill everyone if I see whitewashed Ginger AGAIN /j
     <summary>🤍</summary>
     
 # About Me!
-I’m 13 ! 15+ iwec. My Irl name is **SaiMai** or short one is **Mai**. unless close do not call me **SaiMai**, it makes me uncomf. I’m from **Thailand** ! My favorite Country is **United Kingdom/England** ! *(including Hetalia)*. 
+<sup><sub>I’m 13 ! 15+ iwec. My Irl name is **SaiMai** or short one is **Mai**. unless close do not call me **SaiMai**, it makes me uncomf. I’m from **Thailand** ! My favorite Country is **United Kingdom/England** ! *(including Hetalia)*.</sub></sup>
 
 
-I love Drawing😳😳😳 My hobbies is Drawing, listen to music, play games and more. My favorite Songs is **Sweet Boy** - Malcolm Todd and **Erica Western Teleport** - Emperor X😳😳😳
+<sup><sub>I love Drawing😳😳😳 My hobbies is Drawing, listen to music, play games and more. My favorite Songs is **Sweet Boy** - Malcolm Todd and **Erica Western Teleport** - Emperor X😳😳😳</sub></sup>
 
 
-I want online friendsss but I have <a href="https://en.wikipedia.org/wiki/Social_anxiety">social anxiety</a>😥😥😥 & Two things that you should know about me. **I HATE PINEAPPLES VERY MUCH** and **IM SCARED OF BALLOONS** !!
+<sup><sub>I want online friendsss but I have <a href="https://en.wikipedia.org/wiki/Social_anxiety">social anxiety</a>😥😥😥 & Two things that you should know about me. **I HATE PINEAPPLES VERY MUCH** and **IM SCARED OF BALLOONS** !!</sub></sup>
 
-I’m <a href="https://lgbtqia.fandom.com/wiki/Transgander">**Trans boy**</a>, <a href="https://lgbtqia.fandom.com/wiki/Aroace">**Aroace**</a> and <a href="https://lgbtqia.fandom.com/wiki/Bisexual">**Bisexual**</a>. My pronouns are **She/her** and **He/Him**
+<sup><sub>I’m <a href="https://lgbtqia.fandom.com/wiki/Transgander">**Trans boy**</a>, <a href="https://lgbtqia.fandom.com/wiki/Aroace">**Aroace**</a> and <a href="https://lgbtqia.fandom.com/wiki/Bisexual">**Bisexual**</a>. My pronouns are **She/her** and **He/Him**</sub></sup>
 # Vents
-My classmates ship me and my male bsf and.. it makes me **uncomf** so I don’t care if they ship me with him. But I HATE WHEN THEY SHIP ME WITH MY *COUSIN* AND I see him as *both* a **cousin** and a **younger brother** to me IM SO ***UNCOMF*** WITH THAT as i see him as younger brother.. YOU *(I mean my **classmates** not you)* CANT just shipping me with him Because he’s like another family to me just not by blood.. sigh.. and he’s 11
+<sup><sub>My classmates ship me and my male bsf and.. it makes me **uncomf** so I don’t care if they ship me with him. But I HATE WHEN THEY SHIP ME WITH MY *COUSIN* AND I see him as *both* a **cousin** and a **younger brother** to me IM SO ***UNCOMF*** WITH THAT as i see him as younger brother.. YOU *(I mean my **classmates** not you)* CANT just shipping me with him Because he’s like another family to me just not by blood.. sigh.. and he’s 11</sub></sup>
 
   </details>
+<div align="center">
+  <details>
+    <summary>❔</summary>
+
+<sup><sub>if I were friends with problematic peoples, I won’t support them</sub></sup>
+
+<sup><sub>if u were friends with pawchump/karin. dni. asking 15y out while being adult (I know this from @bakingsweets) and they’re my old online friend.</sub></sup>
+
 </div>
 
 #
-- feel free to c*h me !, w2i, w2ship, Do not copy/inspo/cover, problematic/darkshipper</a>/kidshipper or pedo/zoophile dni, racism/racist dni, homophobias/Transphobias dni.
-- I love shipping rarepairs, ok.
-- I always making new ocs and delete the old one if the old oc still here That's mean I like that oc and don't want to delete it.
-- One of my struggles is being friends with problematic people. I don't jump to conclusions or judge anyone without solid proof, so I only see them that way once there's clear evidence. Still, it makes me feel a bit uneasy since I'm not problematic myself, and I’m worried they’ll unfriend or ignore me if they find out I know. and I know it’s wrong to being friends with problematic, I just don’t want them to hate or dislike me and I’m too scared to unfriend them because I always overthink about it.
+<sup><sub>feel free to c*h me !, w2i, w2ship, Do not copy/inspo/cover, problematic/darkshipper</a>/kidshipper or pedo/zoophile dni, racism/racist dni, homophobias/Transphobias dni.</sub></sup>
+<sup><sub>I love shipping rarepairs, ok.</sub></sup>
+<sup><sub>I always making new ocs and delete the old one if the old oc still here That's mean I like that oc and don't want to delete it.</sub></sup>
+<sup><sub>One of my struggles is being friends with problematic people. I don't jump to conclusions or judge anyone without solid proof, so I only see them that way once there's clear evidence. Still, it makes me feel a bit uneasy since I'm not problematic myself, and I’m worried they’ll unfriend or ignore me if they find out I know. and I know it’s wrong to being friends with problematic, I just don’t want them to hate or dislike me and I’m too scared to unfriend them because I always overthink about it.</sub></sup>
