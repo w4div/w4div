@@ -4,7 +4,7 @@
 
 <img src="https://cdn.phototourl.com/anon/2026-12-18-e5e6cfb0-f7c0-4602-a370-1d0bbd86047d.png" width="350"><img src="https://cdn.phototourl.com/anon/2026-12-18-e5e6cfb0-f7c0-4602-a370-1d0bbd86047d.png" width="350">
 
-<sup><sub>ISFP-T. I’m kinda shy, having social anxiety and cannot makes friends in games cuz got scared to talk</sub></sup>
+<sup><sub>ISFP-T. I’m kinda shy, having social anxiety, overthink and something like that</sub></sup>
 
 <sup><sub>England awww so moe very moe awww awwww</sub></sup>
 
