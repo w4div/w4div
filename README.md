@@ -91,10 +91,10 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
     <summary>🤍</summary>
     
 # <sup><sub>About Me!
-I’m 13 ! 15+ iwec. My Irl name is **SaiMai** or short one is **Mai**. unless close do not call me **SaiMai**, it makes me uncomf. I’m from **Thailand** ! My favorite Country is **United Kingdom/England** ! *(including Hetalia)*.</sub></sup>
+<sup><sub>I’m 13 ! 15+ iwec. My Irl name is **SaiMai** or short one is **Mai**. unless close do not call me **SaiMai**, it makes me uncomf. I’m from **Thailand** ! My favorite Country is **United Kingdom/England** ! *(including Hetalia)*.</sub></sup>
 
 
-<sup><sub>I love Drawing😳😳😳 My hobbies is Drawing, listen to music, play games and more. My favorite Songs is **Sweet Boy** - Malcolm Todd and **Erica Western Teleport** - Emperor X😳😳😳</sub></sup>
+<sup><sub>I love Drawing😳😳😳 My hobbies is Drawing, listen to music, play games and more. My favorite Songs is **Sweet Boy** by Malcolm Todd and **Erica Western Teleport** by Emperor X</sub></sup>
 
 
 <sup><sub>I want online friendsss but I have <a href="https://en.wikipedia.org/wiki/Social_anxiety">social anxiety</a>😥😥😥 & Two things that you should know about me. **I HATE PINEAPPLES VERY MUCH** and **IM SCARED OF BALLOONS** !!</sub></sup>
