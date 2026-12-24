@@ -113,7 +113,7 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 
 <sup><sub>if u were friends with pawchump/karin. dni. asking 15y friend out while being adult (I know this from @bakingsweets) was friends with pawlickk and they’re my old online friend.</sub></sup>
 
-<sup><sub>if u were friends with rainingtornfeathers. dni. coal yumeshipper, darkship and was friends with pawlickk.</sub></sup>
+<sup><sub>if u were friends with rainingtornfeathers. dni. coal yume, darkship and was friends with pawlickk.</sub></sup>
 
 <sub><sup>problematic, darkshipper, pedo, zoo, transphobia, homophobia, racism and old problematic friends dni.</sub></sup>
   </details>
@@ -125,7 +125,7 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 
 <sup><sub>I love all Waxwell designs except if u makes him looks weird and ship him with dogs or minors.</sub></sup>
 
-<sup><sub>im waxwell’s biggest fan and yumeshipper. also I’m dessa’s yumeshipper too. sharing yay</sub></sup>
+<sup><sub>im waxwell’s biggest fan and waxwell yume. also I’m dessa yume too. sharing yay</sub></sup>
 
 <sup><sub>im England’s biggest fan and I’m England fictkin ! tsun tsun haha I feel like Tsundere rn, also IM not, I just imagine.</sub></sup>
 
