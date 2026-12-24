@@ -129,7 +129,7 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 
 <sup><sub>im England’s biggest fan and I’m England fictkin ! tsun tsun haha I feel like Tsundere rn, also IM not, I just imagine.</sub></sup>
 
-<sup><sub>if I were friends with problematic peoples, I won’t support them and if they were trying to heal themselves, that’s fine ! so it doesn’t make me feel uncomfortable anymore.</sub></sup>
+<sup><sub>if I were friends with problematic peoples, I won’t support them and if they were trying to heal themselves, that’s fine ! so it doesn’t make me feel uncomfortable anymore. stay safe !</sub></sup>
 
   </details>
 </div>
