@@ -91,7 +91,7 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
     <summary><sup><sub>🤍</sub></sup></summary>
     
 # <sup><sub>About Me!
-<sup><sub>I’m 13 ! 15+ iwec. My Irl name is **SaiMai** or short one is **Mai**. unless close do not call me **SaiMai**, it makes me uncomf. I’m from **Thailand** ! My favorite Country is **United Kingdom/England** ! *(including Hetalia)*.</sub></sup>
+<sup><sub>I’m 13 ! 15+ iwec. My name is **SaiMai** or short one is **Mai**. unless close do not call me **SaiMai**, it makes me uncomf. I’m from **Thailand** ! My favorite Country is **United Kingdom/England** ! *(including Hetalia)*.</sub></sup>
 
 
 <sup><sub>I love Drawing😳😳😳 My hobbies is Drawing, listen to music, play games and more. My favorite Songs is **Sweet Boy** by Malcolm Todd and **Erica Western Teleport** by Emperor X</sub></sup>
