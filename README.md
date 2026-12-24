@@ -80,7 +80,7 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 #
 <div align="center">
   <details>
-    <summary>🐾</summary>
+    <summary><sup><sub>🐾</sub></sup></summary>
     
   ![coolestpony](https://cdn.phototourl.com/anon/2026-11-30-4e99939f-1cea-4a41-b3a3-93688b7ca4dc.jpg) <sup><sub>Voidirusbli is my old user !</sub></sup>
   </details>
@@ -88,7 +88,7 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 
 <div align="center">
   <details>
-    <summary>🤍</summary>
+    <summary><sup><sub>🤍</sub></sup></summary>
     
 # <sup><sub>About Me!
 <sup><sub>I’m 13 ! 15+ iwec. My Irl name is **SaiMai** or short one is **Mai**. unless close do not call me **SaiMai**, it makes me uncomf. I’m from **Thailand** ! My favorite Country is **United Kingdom/England** ! *(including Hetalia)*.</sub></sup>
@@ -109,9 +109,7 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 </div>
 <div align="center">
   <details>
-    <summary><sub><sup>❕ DNI list</sub></sup></summary>
-
-<sup><sub>if I were friends with problematic peoples, I won’t support them</sub></sup>
+    <summary><sub><sup>❕ dni list</sub></sup></summary>
 
 <sup><sub>if u were friends with pawchump/karin. dni. asking 15y friend out while being adult (I know this from @bakingsweets) was friends with pawlickk and they’re my old online friend.</sub></sup>
 
@@ -127,15 +125,17 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 
 <sup><sub>I love all Waxwell designs except if u makes him looks weird and ship him with dogs or minors.</sub></sup>
 
-<sup><sub>im waxwell’s biggest fan, yumeshipper and I kin Waxwell. also I’m dessa’s yumeshipper too, and im Dessa fictkin !</sub></sup>
+<sup><sub>im waxwell’s biggest fan and yumeshipper. also I’m dessa’s yumeshipper too</sub></sup>
 
 <sup><sub>im England’s biggest fan and I’m England fictkin ! tsun tsun haha I feel like Tsundere rn, also IM not, I just imagine.</sub></sup>
+
+<sup><sub>if I were friends with problematic peoples, I won’t support them and if they were trying to heal themselves, that’s fine ! so it doesn’t make me feel uncomfortable anymore.</sub></sup>
 
   </details>
 </div>
 
 #
-<sup><sub>feel free to c*h me !, w2i, w2ship, Do not copy/inspo/cover, problematic/darkshipper</a>/kidshipper or pedo/zoophile dni, racism/racist dni, homophobias/Transphobias dni.</sub></sup>
+<sup><sub>feel free to c*h me !, w2i, w2ship, Do not copy, Do not take a inspo and Do not cover unless friends.</sub></sup>
 
 <sup><sub>I love shipping rarepairs, ok.</sub></sup>
 
