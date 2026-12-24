@@ -106,9 +106,10 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 <sub><sup>**(24/12/26)** asking me if I could be his girlfriend even though he's my cousin ?? Just because I held his jacket for him, does that mean we're dating ??</sub></sup>
 
   </details>
+</div>
 <div align="center">
   <details>
-    <summary><sub><sup>DNI list</sub></sup></summary>
+    <summary><sub><sup>❕ DNI list</sub></sup></summary>
 
 <sup><sub>if I were friends with problematic peoples, I won’t support them</sub></sup>
 
@@ -117,9 +118,17 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 <sup><sub>if u were friends with rainingtornfeathers. dni. shipping Waxwell x coal, darkship and was friends with pawlickk.</sub></sup>
 
 <sub><sup>problematic, darkshipper, pedo, zoo, transphobia, homophobia, racism and old problematic friends dni.</sub></sup>
-
+  </details>
 </div>
 
+<div align="center">
+  <details>
+    <summary><sub><sup>💤</sub></sup></summary>
+
+<sup><sub>I love all Waxwell designs except if u makes him looks weird and ship him with dogs or minors.</sub></sup>
+
+  </details>
+</div>
 #
 <sup><sub>feel free to c*h me !, w2i, w2ship, Do not copy/inspo/cover, problematic/darkshipper</a>/kidshipper or pedo/zoophile dni, racism/racist dni, homophobias/Transphobias dni.</sub></sup>
 
