@@ -125,7 +125,7 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 
 <sup><sub>I love all Waxwell designs except if u makes him looks weird and ship him with dogs or minors.</sub></sup>
 
-<sup><sub>im waxwell’s biggest fan and yumeshipper. also I’m dessa’s yumeshipper too</sub></sup>
+<sup><sub>im waxwell’s biggest fan and yumeshipper. also I’m dessa’s yumeshipper too. sharing yay</sub></sup>
 
 <sup><sub>im England’s biggest fan and I’m England fictkin ! tsun tsun haha I feel like Tsundere rn, also IM not, I just imagine.</sub></sup>
 
