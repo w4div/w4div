@@ -101,7 +101,7 @@ I’m 13 ! 15+ iwec. My Irl name is **SaiMai** or short one is **Mai**. unless c
 
 <sup><sub>I’m <a href="https://lgbtqia.fandom.com/wiki/Transgander">**Trans boy**</a>, <a href="https://lgbtqia.fandom.com/wiki/Aroace">**Aroace**</a> and <a href="https://lgbtqia.fandom.com/wiki/Bisexual">**Bisexual**</a>. My pronouns are **She/her** and **He/Him**</sub></sup>
 # <sup><sub>Vents
-My classmates ship me and my male bsf and.. it makes me **uncomf** so I don’t care if they ship me with him. But I HATE WHEN THEY SHIP ME WITH MY *COUSIN* AND I see him as *both* a **cousin** and a **younger brother** to me IM SO ***UNCOMF*** WITH THAT as i see him as younger brother.. YOU *(I mean my **classmates** not you)* CANT just shipping me with him Because he’s like another family to me just not by blood.. sigh.. and he’s 11</sub></sup>
+<sup><sub>My classmates ship me and my male bsf and.. it makes me **uncomf** so I don’t care if they ship me with him. But I HATE WHEN THEY SHIP ME WITH MY *COUSIN* AND I see him as *both* a **cousin** and a **younger brother** to me IM SO ***UNCOMF*** WITH THAT as i see him as younger brother.. YOU *(I mean my **classmates** not you)* CANT just shipping me with him Because he’s like another family to me just not by blood.. sigh.. and he’s 11</sub></sup>
 
 <sub><sup>**(24/12/26)** asking me if I could be his girlfriend even though he's my cousin ?? Just because I held his jacket for him, does that mean we're dating ??</sub></sup>
 
