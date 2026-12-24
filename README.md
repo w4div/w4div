@@ -115,7 +115,7 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 
 <sup><sub>if u were friends with pawchump/karin. dni. asking 15y friend out while being adult (I know this from @bakingsweets) was friends with pawlickk and they’re my old online friend.</sub></sup>
 
-<sup><sub>if u were friends with rainingtornfeathers. dni. shipping Waxwell x coal, darkship and was friends with pawlickk.</sub></sup>
+<sup><sub>if u were friends with rainingtornfeathers. dni. coal yumeshipper, darkship and was friends with pawlickk.</sub></sup>
 
 <sub><sup>problematic, darkshipper, pedo, zoo, transphobia, homophobia, racism and old problematic friends dni.</sub></sup>
   </details>
