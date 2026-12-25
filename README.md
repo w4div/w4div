@@ -1,6 +1,6 @@
 <div align="center">
 
-# <sup><sub>ENGLAND FICTKIN/CANADA KIN</sub></sup>
+# <sup><sub>Follow GitHub or sign ata to be my friend >_<</sub></sup>
 
 <img src="https://cdn.phototourl.com/anon/2026-12-18-e5e6cfb0-f7c0-4602-a370-1d0bbd86047d.png" width="350"><img src="https://cdn.phototourl.com/anon/2026-12-18-e5e6cfb0-f7c0-4602-a370-1d0bbd86047d.png" width="350">
 
@@ -68,7 +68,7 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 
 # <sup><sub>DW</sub></sup>
 <div align="center">
-<sup><sub><a href="https://dandys-world-robloxhorror.fandom.com/wiki/Shelly">Shelly</a>, <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Dessa">Dessa</a> Fictkins, <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Waxwell">Waxwell</a> Kin and <a href="https://dandys-world-robloxhorror.fandom.com/wiki/Soulvester">Soulvester</a> as fav !</sub></sup>
+<sup><sub>Shelly, Dessa fictkins, Waxwell Kin and Soulvester as fav !</sub></sup>
 
 <sup><sub>Dbls Dessa Fictkin/yume iwec. Dbls Waxwell kin/yume iwec.</sub></sup>
 
@@ -109,7 +109,7 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 </div>
 <div align="center">
   <details>
-    <summary><sub><sup>❕ dni list</sub></sup></summary>
+    <summary><sub><sup>dni list</sub></sup></summary>
 
 <sup><sub>if u were friends with pawchump/karin. dni. asking 15y friend out while being adult (I know this from @bakingsweets) was friends with pawlickk and they’re my old online friend.</sub></sup>
 
@@ -121,13 +121,15 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 
 <div align="center">
   <details>
-    <summary><sub><sup>💤</sub></sup></summary>
+    <summary><sub><sup>kins</sub></sup></summary>
 
 <sup><sub>I love all Waxwell designs except if u makes him looks weird and ship him with dogs or minors.</sub></sup>
 
 <sup><sub>im waxwell’s biggest fan and waxwell yume. also I’m dessa yume too. sharing yay</sub></sup>
 
 <sup><sub>im England’s biggest fan and I’m England fictkin ! tsun tsun haha I feel like Tsundere rn, also IM not, I just imagine.</sub></sup>
+
+<sup><sub>im Belarus yume. my first fav APH character ! when I was non-Hetalia fan.</sub></sup>
 
 <sup><sub>if I were friends with problematic peoples, I won’t support them and if they were trying to heal themselves, that’s fine ! so it doesn’t make me feel uncomfortable anymore. stay safe !</sub></sup>
 
