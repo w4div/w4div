@@ -55,40 +55,23 @@ Color my Tree !
 
 ## <sup><sub>Do not block me without a reason !</sub></sup>
 
-# <sup><sub>APH</sub></sup>
-<div align="center">
-<sup><sub>Ewewew I’m France‘s n1 hater😡😡👎👎 ok js kidding, I just VERY dislike him</sub></sup>
-
-<sup><sub>England Fictkin and Canada kin ! Italy as fav !</sub></sup>
-
 <sup><sub>My oc is Andorra ! In case you didn't know, this country is located between France and Spain !
 and also sometimes my usual pony is Andorra !!</sub></sup>
 
-</div>
-
-# <sup><sub>DW</sub></sup>
-<div align="center">
-<sup><sub>Shelly, Dessa fictkins, Waxwell Kin and Soulvester as fav !</sub></sup>
-
-<sup><sub>Dbls Dessa Fictkin/yume iwec. Dbls Waxwell kin/yume iwec.</sub></sup>
-
 <sup><sub>My oc is Phillipa Capsulon or known as Phil ! there is <a href="https://github.com/PHILLIPACAPSULON">Phil’s GitHub</a> (made by me) and her personality on repostitory in this GitHub</sub></sup>
-
-<sup><sub>I’m gonna kill everyone if I see whitewashed Ginger AGAIN /j</sub></sup>
-</div>
 
 #
 <div align="center">
   <details>
-    <summary><sup><sub>🐾</sub></sup></summary>
+    <summary><sup><sub>pt</sub></sup></summary>
     
-  ![coolestpony](https://cdn.phototourl.com/anon/2026-11-30-4e99939f-1cea-4a41-b3a3-93688b7ca4dc.jpg) <sup><sub>Voidirusbli is my old user !</sub></sup>
+  <img src="https://cdn.phototourl.com/anon/2026-11-30-4e99939f-1cea-4a41-b3a3-93688b7ca4dc.jpg" width="300"><sup><sub>Voidirusbli is my old user !</sub></sup>
   </details>
 </div>
 
 <div align="center">
   <details>
-    <summary><sup><sub>🤍</sub></sup></summary>
+    <summary><sup><sub>🐾</sub></sup></summary>
     
 # <sup><sub>About Me!
 <sup><sub>I’m 13 ! 15+ iwec. My name is **SaiMai** or short one is **Mai**. unless close do not call me **SaiMai**, it makes me uncomf. I’m from **Thailand** ! My favorite Country is **United Kingdom/England** ! *(including Hetalia)*.</sub></sup>
@@ -121,17 +104,22 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 
 <div align="center">
   <details>
-    <summary><sub><sup>kins</sub></sup></summary>
-
-<sup><sub>I love all Waxwell designs except if u makes him looks weird and ship him with dogs or minors.</sub></sup>
-
-<sup><sub>im waxwell’s biggest fan and waxwell yume. also I’m dessa yume too. sharing yay</sub></sup>
-
-<sup><sub>im England’s biggest fan and I’m England fictkin ! tsun tsun haha I feel like Tsundere rn, also IM not, I just imagine.</sub></sup>
-
-<sup><sub>im Belarus yume. my first fav APH character ! when I was non-Hetalia fan.</sub></sup>
+    <summary><sub><sup>p</sub></sup></summary>
 
 <sup><sub>if I were friends with problematic peoples, I won’t support them and if they were trying to heal themselves, that’s fine ! so it doesn’t make me feel uncomfortable anymore. stay safe !</sub></sup>
+
+  </details>
+</div>
+
+<div align="center">
+  <details>
+    <summary><sub><sup>kins</sub></sup></summary>
+
+<sup><sub>Shelly, Dessa fictkins, Waxwell kin and Soulvester as fav ! dbls int freely</sub></sup>
+
+<sup><sub>England fictkin, Canada kin and Italy as fav ! dbls int freely</sub></sup>
+
+<sup><sub>Elliot fictkin, Chance, Two Time kins and 1x1x1x1 as fav and I’m his BIGGEST Fan !</sub></sup>
 
   </details>
 </div>
