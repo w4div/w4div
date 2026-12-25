@@ -113,26 +113,21 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 
 <div align="center">
   <details>
-    <summary><sub><sup>kins</sub></sup></summary>
+    <summary><sub><sup>doubles iwec</sub></sup></summary>
 
-<sup><sub>Shelly, Dessa fictkins, Waxwell kin and Soulvester as fav ! dbls int freely</sub></sup>
+<sup><sub>England, Canada kins / Belarus yumes</sub></sup>
 
-<sup><sub>England fictkin, Canada kin and Italy as fav ! dbls int freely</sub></sup>
+<sup><sub>Waxwell, Dessa, Shelly kins / Waxwell, Dessa yumes</sub></sup>
 
-<sup><sub>Elliot fictkin, Chance, Two Time kins and 1x1x1x1 as fav and I’m their BIGGEST Fan ! Dbls int freely</sub></sup
+<sup><sub>Elliot, Two Time, Chance kins / Elliot, 1x1x1x1 yumes</sub></sup>
 
-  </details>
-</div>
+<sup><sub>Marshall kins</sub></sup>
 
-<div align="center">
-  <details>
-    <summary><sub><sup>yumes</sub></sup></summary>
+<sup><sub>Artful, Banana Peel kins</sub></sup>
 
-<sup><sub>Waxwell and Dessa yumes</sub></sup>
+<sup><sub>Shadow milk cookie, Golden cheese cookie kins / Shadow milk cookie yumes</sub></sup>
 
-<sup><sub>Belarus yumes</sub></sup>
-
-<sup><sub>Elliot and 1x1x1x1 yumes</sub></sup>
+<sup><sub>Kenny kins</sub></sup>
 
   </details>
 </div>
