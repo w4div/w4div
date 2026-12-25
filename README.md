@@ -113,21 +113,13 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 
 <div align="center">
   <details>
-    <summary><sub><sup>doubles iwec</sub></sup></summary>
+    <summary><sub><sup>my yumes </sub></sup></summary>
 
-<sup><sub>England, Canada kins / Belarus yumes</sub></sup>
+<sup><sub>Belarus yume</sub></sup>
 
-<sup><sub>Waxwell, Dessa, Shelly kins / Waxwell, Dessa yumes</sub></sup>
+<sup><sub>Waxwell, Dessa yumes</sub></sup>
 
-<sup><sub>Elliot, Two Time, Chance kins / Elliot, 1x1x1x1 yumes</sub></sup>
-
-<sup><sub>Marshall kins</sub></sup>
-
-<sup><sub>Artful, Banana Peel kins</sub></sup>
-
-<sup><sub>Shadow milk cookie, Golden cheese cookie kins / Shadow milk cookie yumes</sub></sup>
-
-<sup><sub>Kenny kins</sub></sup>
+<sup><sub>Elliot, 1x1x1x1 yumes</sub></sup>
 
   </details>
 </div>
