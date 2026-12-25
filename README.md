@@ -119,7 +119,20 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 
 <sup><sub>England fictkin, Canada kin and Italy as fav ! dbls int freely</sub></sup>
 
-<sup><sub>Elliot fictkin, Chance, Two Time kins and 1x1x1x1 as fav and I’m his BIGGEST Fan !</sub></sup>
+<sup><sub>Elliot fictkin, Chance, Two Time kins and 1x1x1x1 as fav and I’m their BIGGEST Fan ! Dbls int freely</sub></sup
+
+  </details>
+</div>
+
+<div align="center">
+  <details>
+    <summary><sub><sup>yumes</sub></sup></summary>
+
+<sup><sub>Waxwell and Dessa yumes</sub></sup>
+
+<sup><sub>Belarus yumes</sub></sup>
+
+<sup><sub>Elliot and 1x1x1x1 yumes</sub></sup>
 
   </details>
 </div>
