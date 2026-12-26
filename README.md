@@ -60,6 +60,10 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 
 <sup><sub>My oc is Phillipa Capsulon or known as Phil ! there is <a href="https://github.com/PHILLIPACAPSULON">Phil’s GitHub</a> (made by me) and her personality on repostitory in this GitHub</sub></sup>
 
+<sup><sub>Im Belarus yume doubles iwc. also Im Waxwell and Dessa yume. Waxwell Doubles iwec, Dessa Doubles iwc</sub></sup>
+
+<sup><sub>Diodessa, Soulbasket, Berryfunny dniuf KnightFlame dni</sub></sup>
+
 #
 <div align="center">
   <details>
@@ -107,20 +111,6 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
     <summary><sub><sup>p</sub></sup></summary>
 
 <sup><sub>if I were friends with problematic peoples, I won’t support them and if they were trying to heal themselves, that’s fine ! so it doesn’t make me feel uncomfortable anymore. stay safe !</sub></sup>
-
-  </details>
-</div>
-
-<div align="center">
-  <details>
-    <summary><sub><sup>my yumes </sub></sup></summary>
-
-<sup><sub>Belarus yume</sub></sup>
-
-<sup><sub>Waxwell, Dessa yumes</sub></sup>
-
-<sup><sub>Elliot, 1x1x1x1 yumes</sub></sup>
-
   </details>
 </div>
 
