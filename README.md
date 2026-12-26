@@ -102,7 +102,8 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 
 <sup><sub>if u were friends with rainingtornfeathers. dni. coal yume, darkship and was friends with pawlickk.</sub></sup>
 
-<sub><sup>problematic, darkshipper, pedo, zoo, transphobia, homophobia, racism and old problematic friends dni.</sub></sup>
+<sub><sup>problematic, darkshipper, pedo, zoo, transphobia, homophobia, racism, old problematic friends making racist jokes, r4pe jokes and saying n word intentionally dni.</sub></sup>
+
   </details>
 </div>
 
