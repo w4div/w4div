@@ -98,20 +98,24 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
   <details>
     <summary><sub><sup>dni list</sub></sup></summary>
 
-<sup><sub>if u were friends with pawchump/karin. dni. asking 15y friend out while being adult (I know this from @bakingsweets) was friends with pawlickk and they’re my old online friend.</sub></sup>
+<sup><sub>if u were friends with pawchump/karin. dni. asking 15y friend out while being adult (I know this from @<a href="https://github.com/bakingsweets">bakingsweets</a>) was friends with pawlickk and they’re my old online friend.</sub></sup>
 
 <sup><sub>if u were friends with rainingtornfeathers. dni. coal yume, darkship and was friends with pawlickk.</sub></sup>
 
-<sub><sup>problematic, darkshipper, pedo, zoo, transphobia, homophobia, racism, old problematic friends, making racist jokes, r4pe jokes and saying n word intentionally dni.</sub></sup>
+<sup><sub>if u were friends with pawlickk. dni. pro/darkship.</sub></sup>
+
+<sub><sup>problematic(excpect if they was trying to heal themselves), darkshipper, pedo, zoo, transphobia, homophobia, racism, old problematic friends, making racist jokes, r4pe jokes and saying n word intentionally dni.</sub></sup>
 
   </details>
 </div>
 
 <div align="center">
   <details>
-    <summary><sub><sup>p</sub></sup></summary>
+    <summary><sub><sup>42</sub></sup></summary>
 
 <sup><sub>if I were friends with problematic peoples, I won’t support them and if they were trying to heal themselves, that’s fine ! so it doesn’t make me feel uncomfortable anymore. stay safe !</sub></sup>
+
+<sup><sub>some of you might know i was cuddling w/ @HenryTheHorrid bcz he is BobettesStar’s Friend, I do not support him as well bcz he is pro/dark/comshipper and trying to heal from trauma. also I don’t follow them, at first I do, but now I unfollow. I do trust @bakingsweets information bcz they’re his ex-friend, also I don’t want to talk too much about @bakingsweets if it makes them uncomfortable, but I do trust the information or evidence they have provided.</sub></sup>
   </details>
 </div>
 
