@@ -98,7 +98,7 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
   <details>
     <summary><sub><sup>dni list</sub></sup></summary>
 
-<sup><sub>if u were friends with pawchump/karin. dni. asking 15y friend out while being adult (I know this from @<a href="https://github.com/bakingsweets">bakingsweets</a>) was friends with pawlickk and they’re my old online friend.</sub></sup>
+<sup><sub>if u were friends with pawchump/karin. dni. asking 15y friend out while being adult (I know this from <a href="https://github.com/bakingsweets">@bakingsweets</a>) was friends with pawlickk and they’re my old online friend.</sub></sup>
 
 <sup><sub>if u were friends with rainingtornfeathers. dni. coal yume, darkship and was friends with pawlickk.</sub></sup>
 
