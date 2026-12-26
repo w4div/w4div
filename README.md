@@ -75,7 +75,7 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 
 <div align="center">
   <details>
-    <summary><sup><sub>🐾</sub></sup></summary>
+    <summary><sup><sub>about me .</sub></sup></summary>
     
 # <sup><sub>About Me!
 <sup><sub>I’m 13 ! 15+ iwec. My name is **SaiMai** or short one is **Mai**. unless close do not call me **SaiMai**, it makes me uncomf. I’m from **Thailand** ! My favorite Country is **United Kingdom/England** ! *(including Hetalia)*.</sub></sup>
