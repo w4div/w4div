@@ -81,7 +81,7 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 
 <sup><sub>Bday - 14 june</sub></sup>
 
-<sup><sub>shy , social anxiety</sub></sup>
+<sup><sub>shy , social anxiety , overthinks</sub></sup>
 <div align="center">
   <details>
     <summary><sup><sub>pt</sub></sup></summary>
