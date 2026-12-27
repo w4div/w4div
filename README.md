@@ -78,6 +78,8 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 <sup><sub>She / He . 13 / 15+ iwec</sub></sup>
 
 <sup><sub>Transgender boy, Bisexual & Aroace</sub></sup>
+
+<sup><sub>Bday - 14 june</sub></sup>
 <div align="center">
   <details>
     <summary><sup><sub>pt</sub></sup></summary>
