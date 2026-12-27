@@ -80,6 +80,8 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 <sup><sub>Transgender boy, Bisexual & Aroace</sub></sup>
 
 <sup><sub>Bday - 14 june</sub></sup>
+
+<sup><sub>shy , social anxiety</sub></sup>
 <div align="center">
   <details>
     <summary><sup><sub>pt</sub></sup></summary>
