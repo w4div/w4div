@@ -71,6 +71,7 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 <sup><sub>Diodessa, Soulbasket, Berryfunny dniuf KnightFlame dni</sub></sup>
 
 #
+
 <div align="center">
   <details>
     <summary><sup><sub>pt</sub></sup></summary>
@@ -79,27 +80,6 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
   </details>
 </div>
 
-<div align="center">
-  <details>
-    <summary><sup><sub>about me .</sub></sup></summary>
-    
-# <sup><sub>About Me!
-<sup><sub>I’m 13 ! 15+ iwec. My name is **SaiMai** or short one is **Mai**. unless close do not call me **SaiMai**, it makes me uncomf. I’m from **Thailand** ! My favorite Country is **United Kingdom/England** ! *(including Hetalia)*.</sub></sup>
-
-
-<sup><sub>I love Drawing😳😳😳 My hobbies is Drawing, listen to music, play games and more. My favorite Songs is **Sweet Boy** by Malcolm Todd and **Erica Western Teleport** by Emperor X</sub></sup>
-
-
-<sup><sub>I want online friendsss but I have <a href="https://en.wikipedia.org/wiki/Social_anxiety">social anxiety</a>😥😥😥 & Two things that you should know about me. **I HATE PINEAPPLES VERY MUCH** and **IM SCARED OF BALLOONS** !!</sub></sup>
-
-<sup><sub>I’m <a href="https://lgbtqia.fandom.com/wiki/Transgander">**Trans boy**</a>, <a href="https://lgbtqia.fandom.com/wiki/Aroace">**Aroace**</a> and <a href="https://lgbtqia.fandom.com/wiki/Bisexual">**Bisexual**</a>. My pronouns are **She/her** and **He/Him**</sub></sup>
-# <sup><sub>Vents
-<sup><sub>My classmates ship me and my male bsf and.. it makes me **uncomf** so I don’t care if they ship me with him. But I HATE WHEN THEY SHIP ME WITH MY *COUSIN* AND I see him as *both* a **cousin** and a **younger brother** to me IM SO ***UNCOMF*** WITH THAT as i see him as younger brother.. YOU *(I mean my **classmates** not you)* CANT just shipping me with him Because he’s like another family to me just not by blood.. sigh.. and he’s 11</sub></sup>
-
-<sub><sup>**(24/12/26)** asking me if I could be his girlfriend even though he's my cousin ?? Just because I held his jacket for him, does that mean we're dating ??</sub></sup>
-
-  </details>
-</div>
 <div align="center">
   <details>
     <summary><sub><sup>dni list</sub></sup></summary>
