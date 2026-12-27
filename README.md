@@ -111,7 +111,7 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 
 <sup><sub>if I were friends with problematic peoples, I won’t support them and if they were trying to heal themselves, that’s fine ! so it doesn’t make me feel uncomfortable anymore. stay safe !</sub></sup>
 
-<sup><sub>some of you might know i was cuddling w/ @HenryTheHorrid bcz he is BobettesStar’s Friend, I do not support him as well bcz he is pro/dark/comshipper and trying to heal from trauma. also I don’t follow them, at first I do, but now I unfollow. I do trust @bakingsweets information bcz they’re his ex-friend, also I don’t want to talk too much about @bakingsweets if it makes them uncomfortable, but I do trust the information or evidence they have provided.</sub></sup>
+<sup><sub>some of you might know i was cuddling w/ @HenryTheHorrid bcz he is Friend’s Friend, I do not support him as well bcz he is pro/dark/comshipper and trying to heal from trauma. also I don’t follow them, at first I do, but now I unfollow. I do trust @bakingsweets information bcz they’re his ex-friend, also I don’t want to talk too much about @bakingsweets if it makes them uncomfortable, but I do trust the information or evidence they have provided.</sub></sup>
   </details>
 </div>
 
