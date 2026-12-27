@@ -71,7 +71,13 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 <sup><sub>Diodessa, Soulbasket, Berryfunny dniuf KnightFlame dni</sub></sup>
 
 #
+<div align="center">
+  
+<sup><sub>Unless Close do not call me **SaiMai**</sub></sup>
 
+<sup><sub>She / He . 13 / 15+ iwec</sub></sup>
+
+<sup><sub>Transgender boy, Bisexual & Aroace</sub></sup>
 <div align="center">
   <details>
     <summary><sup><sub>pt</sub></sup></summary>
