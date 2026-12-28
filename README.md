@@ -82,6 +82,8 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 <sup><sub>Bday - 14 june</sub></sup>
 
 <sup><sub>shy , social anxiety , overthinks</sub></sup>
+
+<sup><sub>I have 20+y discord friends, maybe it’s not a big deal ok?</sub></sup>
 <div align="center">
   <details>
     <summary><sup><sub>pt</sub></sup></summary>
