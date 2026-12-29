@@ -68,7 +68,7 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 
 <sup><sub>Im Belarus yume doubles iwc. also Im Waxwell and Dessa yume. Waxwell Doubles iwec, Dessa Doubles iwc</sub></sup>
 
-<sup><sub>Diodessa, Soulbasket, Berryfunny dniuf KnightFlame dni</sub></sup>
+<sup><sub>Diodessa, Soulbasket, Berryfunny dniuf KnightFlame iwvec/dni</sub></sup>
 
 #
 <div align="center">
@@ -83,7 +83,7 @@ and also sometimes my usual pony is Andorra !!</sub></sup>
 
 <sup><sub>shy , social anxiety , overthinks</sub></sup>
 
-<sup><sub>I have 20+y discord friends, maybe it’s not a big deal ok?</sub></sup>
+<sup><sub>I have 20y+ discord friends, maybe it’s not a big deal ok?</sub></sup>
 <div align="center">
   <details>
     <summary><sup><sub>pt</sub></sup></summary>
